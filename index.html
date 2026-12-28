@@ -3,233 +3,261 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>TAJ / FinGTaj — Autopilot Operations Tracker (Rev 6)</title>
-  <meta name="description" content="Internal TAJ / FinGTaj operations tracker for Ashutosh Kumar (Sir): 21 active single-role members, 15 hourly IST checkpoints, Shorts/social/website status, site audit, and honest blockers." />
-  <meta name="robots" content="noindex, nofollow" />
-  <meta name="referrer" content="strict-origin-when-cross-origin" />
-  <meta name="theme-color" content="#0b1f3a" />
+  <title>TAJ / FinGTaj — Autopilot Command Center (Rev 7)</title>
+  <meta name="description" content="Private executive operations console for TAJ / FinGTaj: 21 active single-role members, 15 hourly IST checkpoints, Shorts/social/website status, site audit, and blockers." />
+  <meta name="robots" content="noindex, nofollow, noarchive" />
+  <meta name="referrer" content="no-referrer" />
+  <meta name="theme-color" content="#07172c" />
   <meta property="og:type" content="website" />
-  <meta property="og:title" content="TAJ / FinGTaj — Autopilot Operations Tracker" />
-  <meta property="og:description" content="21 active members (DOES ONLY), 15 hourly IST checkpoints, honest publish status, dual website audit, and blockers." />
-  <meta name="twitter:card" content="summary" />
-  <meta name="twitter:title" content="TAJ / FinGTaj — Autopilot Operations Tracker" />
-  <meta name="twitter:description" content="Live synced internal operations console for TAJ / FinGTaj." />
-  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230b1f3a'/%3E%3Crect x='7' y='17' width='4' height='8' rx='1' fill='%23f5c518'/%3E%3Crect x='14' y='12' width='4' height='13' rx='1' fill='%23f5c518'/%3E%3Crect x='21' y='7' width='4' height='18' rx='1' fill='%23f5c518'/%3E%3C/svg%3E" />
+  <meta property="og:title" content="TAJ / FinGTaj — Autopilot Command Center" />
+  <meta property="og:description" content="Owner-only operations console protected by Cloudflare Access." />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%2307172c'/%3E%3Crect x='7' y='17' width='4.5' height='8.5' rx='1.2' fill='%23f5c518'/%3E%3Crect x='13.75' y='12' width='4.5' height='13.5' rx='1.2' fill='%23f5c518'/%3E%3Crect x='20.5' y='6.5' width='4.5' height='19' rx='1.2' fill='%23f5c518'/%3E%3C/svg%3E" />
   <style>
     :root {
-      --bg: #f1f5fa;
+      --navy-950: #061326;
+      --navy-900: #07172c;
+      --navy-800: #0d2444;
+      --navy-700: #163663;
+      --gold: #f5c518;
+      --gold-hi: #ffd43b;
+      --gold-soft: #fff8dc;
+      --bg: #eef3f9;
       --surface: #ffffff;
-      --surface-2: #f7f9fc;
-      --ink: #0e1a2b;
-      --muted: #52627b;
-      --line: #d8e1ee;
-      --navy: #0b1f3a;
-      --navy-2: #16335b;
-      --navy-3: #1e4375;
-      --yellow: #f5c518;
-      --yellow-soft: #fff8db;
-      --ok-bg: #e6f4ea; --ok: #137333;
-      --warn-bg: #fef7e0; --warn: #9a5700;
-      --err-bg: #fdecea; --err: #b3261e;
-      --info-bg: #e8f0fe; --info: #174ea6;
-      --shadow: 0 2px 10px rgba(11, 31, 58, .06);
-      --radius: 14px;
+      --surface-2: #f5f8fc;
+      --ink: #0b192c;
+      --muted: #52637d;
+      --line: #d5dfec;
+      --ok-bg: #e6f5ec; --ok: #0f7637;
+      --warn-bg: #fff5db; --warn: #945800;
+      --err-bg: #fdecec; --err: #b42318;
+      --info-bg: #e8f1ff; --info: #154ea8;
+      --shadow-sm: 0 1px 2px rgba(7,23,44,.05), 0 4px 14px rgba(7,23,44,.05);
+      --shadow-lg: 0 14px 36px rgba(7,23,44,.22);
+      --radius: 16px;
     }
     body.dark {
-      --bg: #09111d;
-      --surface: #111c2e;
-      --surface-2: #16243a;
-      --ink: #eef3fb;
-      --muted: #98abc7;
-      --line: #233654;
-      --yellow-soft: #2e2508;
-      --ok-bg: #0f2c1b; --ok: #71d891;
-      --warn-bg: #2e2206; --warn: #f7c756;
-      --err-bg: #361414; --err: #f38b83;
-      --info-bg: #122647; --info: #8bb5f8;
-      --shadow: 0 4px 16px rgba(0, 0, 0, .3);
+      --bg: #050c17;
+      --surface: #0d1829;
+      --surface-2: #132238;
+      --ink: #eef4fc;
+      --muted: #98adc9;
+      --line: #203452;
+      --gold-soft: #2c2306;
+      --ok-bg: #0c2b1a; --ok: #6ee7a0;
+      --warn-bg: #2c2105; --warn: #fbcf58;
+      --err-bg: #351313; --err: #f8938b;
+      --info-bg: #102546; --info: #8cb8ff;
+      --shadow-sm: 0 2px 10px rgba(0,0,0,.35);
+      --shadow-lg: 0 16px 40px rgba(0,0,0,.5);
     }
     * { box-sizing: border-box; }
     html { scroll-behavior: smooth; }
     body {
       margin: 0;
       font-family: ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
-      background: var(--bg);
+      background:
+        radial-gradient(900px 420px at 10% -10%, rgba(245,197,24,.09), transparent 60%),
+        radial-gradient(900px 420px at 95% -5%, rgba(22,54,99,.08), transparent 60%),
+        var(--bg);
       color: var(--ink);
       font-size: 14px;
-      line-height: 1.48;
+      line-height: 1.5;
       -webkit-font-smoothing: antialiased;
     }
     .skip-link {
-      position: absolute; left: -999px; top: 0; background: var(--yellow); color: var(--navy);
+      position: absolute; left: -999px; top: 0; background: var(--gold); color: var(--navy-900);
       padding: 8px 14px; font-weight: 800; z-index: 100; border-radius: 0 0 8px 0;
     }
     .skip-link:focus { left: 0; }
-    :focus-visible { outline: 2px solid var(--yellow); outline-offset: 2px; }
-    .wrap { max-width: 1280px; margin: 0 auto; padding: 16px 16px 32px; }
+    :focus-visible { outline: 2px solid var(--gold); outline-offset: 2px; }
 
-    /* Hero */
+    /* Top Slim Bar */
+    .topbar {
+      background: var(--navy-950);
+      color: rgba(255,255,255,.86);
+      font-size: 11.5px;
+      border-bottom: 1px solid rgba(255,255,255,.08);
+    }
+    .topbar-inner {
+      max-width: 1320px; margin: 0 auto; padding: 7px 16px;
+      display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px;
+    }
+    .tb-left, .tb-right { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
+    .tb-chip {
+      display: inline-flex; align-items: center; gap: 5px;
+      padding: 2px 9px; border-radius: 999px; font-weight: 700; font-size: 11px;
+    }
+    .tb-lock { background: rgba(110,231,160,.14); color: #8af0b2; border: 1px solid rgba(110,231,160,.35); }
+    .tb-ban { background: rgba(248,147,139,.14); color: #fca5a5; border: 1px solid rgba(248,147,139,.35); }
+    .tb-time { font-family: ui-monospace, SFMono-Regular, monospace; color: var(--gold); font-weight: 700; }
+
+    .wrap { max-width: 1320px; margin: 0 auto; padding: 16px 16px 40px; }
+
+    /* Executive Hero */
     .hero {
       position: relative;
       overflow: hidden;
-      background: radial-gradient(circle at 92% 18%, rgba(245,197,24,.18), transparent 36%),
-                  linear-gradient(135deg, var(--navy) 0%, var(--navy-2) 60%, var(--navy-3) 100%);
+      background:
+        radial-gradient(520px 260px at 92% 0%, rgba(245,197,24,.24), transparent 62%),
+        linear-gradient(135deg, var(--navy-900) 0%, var(--navy-800) 58%, var(--navy-700) 100%);
       color: #fff;
-      border-radius: 18px;
-      padding: 20px 22px;
-      border-bottom: 4px solid var(--yellow);
-      box-shadow: 0 10px 30px rgba(11,31,58,.18);
-      display: flex;
-      flex-wrap: wrap;
-      justify-content: space-between;
-      align-items: flex-start;
-      gap: 16px;
-    }
-    .pill-row { display: flex; flex-wrap: wrap; gap: 7px; align-items: center; margin-bottom: 8px; }
-    .pill-gold {
-      background: var(--yellow); color: var(--navy);
-      padding: 3px 10px; border-radius: 999px; font-weight: 800; font-size: 11px; letter-spacing: .03em;
-    }
-    .pill-ghost {
-      background: rgba(255,255,255,.11); border: 1px solid rgba(255,255,255,.16);
-      color: #f4f7fc; padding: 3px 10px; border-radius: 999px; font-size: 11px; font-weight: 600;
-    }
-    .pill-live {
-      background: rgba(113,216,145,.16); border: 1px solid rgba(113,216,145,.45);
-      color: #9bf0b4; padding: 3px 10px; border-radius: 999px; font-size: 11px; font-weight: 700;
-      font-variant-numeric: tabular-nums;
-    }
-    .hero h1 { margin: 0; font-size: clamp(19px, 2.5vw, 24px); letter-spacing: -.015em; }
-    .hero p { margin: 6px 0 0; font-size: 12.5px; color: rgba(255,255,255,.86); max-width: 760px; }
-    .hero code { background: rgba(255,255,255,.14); padding: 1px 6px; border-radius: 5px; font-size: .92em; color: #ffe066; }
-    .hero-actions { display: flex; gap: 8px; flex-wrap: wrap; align-items: center; }
-    .btn {
-      border: 1px solid rgba(255,255,255,.26); background: rgba(255,255,255,.1);
-      color: #fff; padding: 8px 13px; border-radius: 9px; font-size: 12px; font-weight: 700;
-      cursor: pointer; transition: background .15s ease, transform .1s ease;
-    }
-    .btn:hover { background: rgba(255,255,255,.2); }
-    .btn:active { transform: translateY(1px); }
-    .btn-gold { background: var(--yellow); color: var(--navy); border-color: var(--yellow); }
-    .btn-gold:hover { background: #ffd230; }
-
-    /* Firewall ribbon */
-    .firewall {
-      margin-top: 12px;
-      background: var(--err-bg);
-      border: 1px solid color-mix(in srgb, var(--err) 45%, transparent);
-      color: var(--err);
-      border-radius: 11px;
-      padding: 9px 14px;
-      font-size: 12px;
-      font-weight: 700;
-      display: flex;
-      flex-wrap: wrap;
-      gap: 6px;
+      border-radius: 20px;
+      padding: 22px 24px;
+      box-shadow: var(--shadow-lg);
+      border: 1px solid rgba(245,197,24,.22);
+      border-bottom: 4px solid var(--gold);
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) auto;
+      gap: 18px;
       align-items: center;
-      justify-content: space-between;
     }
-    .firewall span.soft { font-weight: 500; opacity: .92; }
+    @media (max-width: 860px) { .hero { grid-template-columns: 1fr; padding: 18px; } }
+    .brand-lockup { display: flex; align-items: center; gap: 12px; margin-bottom: 8px; flex-wrap: wrap; }
+    .brand-tag {
+      display: inline-flex; align-items: center; gap: 6px;
+      background: var(--gold); color: var(--navy-900);
+      font-weight: 900; font-size: 11px; letter-spacing: .05em; text-transform: uppercase;
+      padding: 4px 11px; border-radius: 999px;
+    }
+    .meta-pill {
+      background: rgba(255,255,255,.1); border: 1px solid rgba(255,255,255,.16);
+      color: rgba(255,255,255,.92); font-size: 11px; font-weight: 600;
+      padding: 3px 10px; border-radius: 999px;
+    }
+    .hero h1 {
+      margin: 0; font-size: clamp(20px, 2.7vw, 27px); font-weight: 800; letter-spacing: -.02em; line-height: 1.2;
+    }
+    .hero h1 span { color: var(--gold); }
+    .hero p { margin: 7px 0 0; font-size: 13px; color: rgba(255,255,255,.84); max-width: 740px; }
+    .hero code { background: rgba(255,255,255,.13); color: var(--gold-hi); padding: 1px 6px; border-radius: 5px; font-size: .92em; }
+    .hero-controls { display: flex; flex-direction: column; gap: 8px; align-items: flex-end; min-width: 240px; }
+    @media (max-width: 860px) { .hero-controls { align-items: stretch; min-width: 0; } }
+    .action-row { display: flex; gap: 8px; flex-wrap: wrap; }
+    .btn {
+      display: inline-flex; align-items: center; justify-content: center; gap: 6px;
+      border: 1px solid rgba(255,255,255,.24); background: rgba(255,255,255,.09);
+      color: #fff; padding: 9px 14px; border-radius: 10px; font-size: 12.5px; font-weight: 700;
+      cursor: pointer; transition: all .15s ease;
+    }
+    .btn:hover { background: rgba(255,255,255,.18); transform: translateY(-1px); }
+    .btn-gold { background: var(--gold); color: var(--navy-900); border-color: var(--gold); }
+    .btn-gold:hover { background: var(--gold-hi); }
+    .spotlight {
+      width: 100%; padding: 9px 12px 9px 34px; border-radius: 10px;
+      border: 1px solid rgba(255,255,255,.2); background: rgba(6,19,38,.6); color: #fff;
+      font-size: 12.5px;
+    }
+    .spotlight::placeholder { color: rgba(255,255,255,.58); }
+    .search-box { position: relative; width: 100%; }
+    .search-box svg { position: absolute; left: 11px; top: 50%; transform: translateY(-50%); width: 14px; height: 14px; opacity: .7; color: var(--gold); pointer-events: none; }
 
-    /* KPI 4x2 Grid */
+    /* KPI Bento 4x2 */
     .kpis {
       display: grid;
       grid-template-columns: repeat(4, minmax(0, 1fr));
-      gap: 11px;
-      margin: 14px 0 16px;
+      gap: 12px;
+      margin: 16px 0 18px;
     }
-    @media (max-width: 860px) { .kpis { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+    @media (max-width: 900px) { .kpis { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; } }
     .kpi {
+      position: relative;
       background: var(--surface);
       border: 1px solid var(--line);
-      border-top: 3px solid var(--navy);
       border-radius: var(--radius);
-      padding: 13px 14px;
-      box-shadow: var(--shadow);
-      display: flex;
-      flex-direction: column;
-      gap: 3px;
+      padding: 15px 16px;
+      box-shadow: var(--shadow-sm);
+      overflow: hidden;
+      transition: transform .16s ease, border-color .16s ease;
     }
-    .kpi.k-ok { border-top-color: var(--ok); }
-    .kpi.k-warn { border-top-color: var(--yellow); }
-    .kpi.k-err { border-top-color: var(--err); }
-    .kpi.k-info { border-top-color: var(--info); }
-    .kpi small { color: var(--muted); font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: .04em; }
-    .kpi strong { font-size: 24px; line-height: 1.15; font-variant-numeric: tabular-nums; letter-spacing: -.02em; }
+    .kpi:hover { transform: translateY(-2px); border-color: var(--gold); }
+    .kpi::before {
+      content: ""; position: absolute; left: 0; top: 0; right: 0; height: 3px;
+      background: var(--navy-800);
+    }
+    .kpi.k-ok::before { background: var(--ok); }
+    .kpi.k-gold::before { background: var(--gold); }
+    .kpi.k-err::before { background: var(--err); }
+    .kpi.k-info::before { background: var(--info); }
+    .kpi-head { display: flex; justify-content: space-between; align-items: center; gap: 8px; }
+    .kpi small { color: var(--muted); font-size: 11px; font-weight: 800; text-transform: uppercase; letter-spacing: .045em; }
+    .kpi-ico { width: 28px; height: 28px; border-radius: 8px; background: var(--surface-2); border: 1px solid var(--line); display: grid; place-items: center; color: var(--navy-800); flex-shrink: 0; }
+    body.dark .kpi-ico { color: var(--gold); }
+    .kpi strong { display: block; font-size: 27px; font-weight: 800; letter-spacing: -.025em; line-height: 1.15; margin: 6px 0 2px; font-variant-numeric: tabular-nums; }
     .kpi .sub { font-size: 11.5px; color: var(--muted); }
-    .meter { height: 5px; border-radius: 999px; background: var(--line); overflow: hidden; margin-top: 5px; }
-    .meter > i { display: block; height: 100%; background: var(--yellow); border-radius: 999px; }
+    .meter { height: 5px; border-radius: 999px; background: var(--line); overflow: hidden; margin-top: 9px; }
+    .meter > i { display: block; height: 100%; border-radius: 999px; background: var(--gold); transition: width .4s ease; }
     .kpi.k-ok .meter > i { background: var(--ok); }
     .kpi.k-err .meter > i { background: var(--err); }
+    .kpi.k-info .meter > i { background: var(--info); }
 
-    /* Sticky Tabs */
+    /* Sticky Pill Nav */
     .tab-shell {
-      position: sticky;
-      top: 0;
-      z-index: 20;
-      background: var(--bg);
-      padding: 4px 0 10px;
+      position: sticky; top: 0; z-index: 30;
+      padding: 6px 0 12px;
+      background: linear-gradient(to bottom, var(--bg) 82%, transparent);
     }
     .tabs {
-      display: flex;
-      gap: 6px;
-      overflow-x: auto;
-      white-space: nowrap;
-      background: var(--surface);
-      border: 1px solid var(--line);
-      border-radius: 12px;
-      padding: 5px;
-      box-shadow: var(--shadow);
-      scrollbar-width: thin;
+      display: flex; gap: 5px; overflow-x: auto; white-space: nowrap;
+      background: var(--surface); border: 1px solid var(--line);
+      border-radius: 14px; padding: 6px; box-shadow: var(--shadow-sm);
+      scrollbar-width: none;
     }
+    .tabs::-webkit-scrollbar { display: none; }
     .tab {
       flex: 1 0 auto;
-      border: none;
-      background: transparent;
-      color: var(--muted);
-      padding: 9px 12px;
-      font-size: 12.5px;
-      font-weight: 700;
-      cursor: pointer;
-      border-radius: 8px;
-      transition: background .15s ease, color .15s ease;
+      display: inline-flex; align-items: center; justify-content: center; gap: 6px;
+      border: none; background: transparent; color: var(--muted);
+      padding: 9px 13px; border-radius: 10px;
+      font-size: 12.5px; font-weight: 700; cursor: pointer;
+      transition: all .15s ease;
     }
+    .tab svg { width: 14px; height: 14px; flex-shrink: 0; }
     .tab:hover { background: var(--surface-2); color: var(--ink); }
-    .tab.active { background: var(--navy); color: #fff; box-shadow: inset 0 -2px 0 var(--yellow); }
+    .tab.active {
+      background: var(--navy-900); color: #fff;
+      box-shadow: inset 0 -2px 0 var(--gold), 0 4px 12px rgba(7,23,44,.2);
+    }
+    .tab.active svg { color: var(--gold); }
 
     /* Panels */
+    @keyframes fadeUp { from { opacity: 0; transform: translateY(5px); } to { opacity: 1; transform: none; } }
+    .panel-anim { animation: fadeUp .2s ease; }
     .card {
       background: var(--surface);
       border: 1px solid var(--line);
       border-radius: var(--radius);
-      padding: 16px;
+      padding: 18px;
       margin-bottom: 14px;
-      box-shadow: var(--shadow);
+      box-shadow: var(--shadow-sm);
     }
-    .card h2 { margin: 0 0 8px; font-size: 15.5px; letter-spacing: -.01em; }
-    .controls { display: flex; flex-wrap: wrap; gap: 8px; justify-content: space-between; align-items: center; margin-bottom: 12px; }
+    .card h2 { margin: 0 0 6px; font-size: 16px; font-weight: 800; letter-spacing: -.01em; }
+    .card-lead { margin: 0 0 12px; font-size: 12.5px; color: var(--muted); }
+    .controls { display: flex; flex-wrap: wrap; gap: 9px; justify-content: space-between; align-items: center; margin-bottom: 12px; }
     .chip-row { display: flex; flex-wrap: wrap; gap: 6px; }
     .chip {
       border: 1px solid var(--line); background: var(--surface-2); color: var(--ink);
-      padding: 5px 11px; border-radius: 999px; font-size: 11.5px; font-weight: 700; cursor: pointer;
+      padding: 5px 12px; border-radius: 999px; font-size: 11.5px; font-weight: 700; cursor: pointer;
+      transition: all .14s ease;
     }
-    .chip:hover { border-color: var(--navy); }
-    .chip.active { background: var(--navy); color: #fff; border-color: var(--navy); }
-    input[type="search"] {
-      padding: 8px 12px; border: 1px solid var(--line); border-radius: 9px;
-      background: var(--surface-2); color: var(--ink); font-size: 12.5px; min-width: 220px; width: 100%; max-width: 280px;
+    .chip:hover { border-color: var(--navy-800); }
+    .chip.active { background: var(--navy-900); color: var(--gold); border-color: var(--navy-900); }
+    .input {
+      padding: 8px 12px; border: 1px solid var(--line); border-radius: 10px;
+      background: var(--surface-2); color: var(--ink); font-size: 12.5px; min-width: 220px; width: 100%; max-width: 290px;
     }
+
+    /* Tables */
     .table-wrap { overflow-x: auto; -webkit-overflow-scrolling: touch; }
     table { width: 100%; border-collapse: collapse; font-size: 12.5px; min-width: 640px; }
-    th, td { padding: 9px 10px; border-bottom: 1px solid var(--line); text-align: left; vertical-align: top; }
-    th { background: var(--surface-2); color: var(--muted); font-size: 11px; text-transform: uppercase; letter-spacing: .04em; font-weight: 800; }
-    tr:last-child td { border-bottom: none; }
+    th, td { padding: 10px 11px; border-bottom: 1px solid var(--line); text-align: left; vertical-align: top; }
+    th { background: var(--surface-2); color: var(--muted); font-size: 10.5px; text-transform: uppercase; letter-spacing: .05em; font-weight: 800; }
     tbody tr:hover { background: var(--surface-2); }
+    tr:last-child td { border-bottom: none; }
 
     /* Badges */
     .badge {
       display: inline-flex; align-items: center; gap: 4px;
-      padding: 2px 9px; border-radius: 999px;
+      padding: 3px 9px; border-radius: 999px;
       font-size: 11px; font-weight: 800; white-space: nowrap;
     }
     .b-ok { background: var(--ok-bg); color: var(--ok); }
@@ -237,65 +265,106 @@
     .b-err { background: var(--err-bg); color: var(--err); }
     .b-info { background: var(--info-bg); color: var(--info); }
 
-    /* Member Cards */
-    .grid-3 { display: grid; grid-template-columns: repeat(auto-fit, minmax(295px, 1fr)); gap: 11px; }
+    /* Grids & Member Cards */
+    .grid-3 { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 12px; }
     .grid-2 { display: grid; grid-template-columns: repeat(auto-fit, minmax(340px, 1fr)); gap: 14px; }
     .member {
-      border: 1px solid var(--line); border-radius: 12px; padding: 13px; background: var(--surface-2);
-      display: flex; flex-direction: column; gap: 7px; transition: border-color .15s ease, transform .15s ease;
+      background: var(--surface-2);
+      border: 1px solid var(--line);
+      border-radius: 13px;
+      padding: 14px;
+      display: flex; flex-direction: column; gap: 8px;
+      transition: transform .15s ease, border-color .15s ease;
     }
-    .member:hover { border-color: var(--yellow); transform: translateY(-1px); }
-    .member-top { display: flex; justify-content: space-between; gap: 8px; align-items: flex-start; }
-    .member h3 { margin: 1px 0 0; font-size: 14.5px; }
+    .member:hover { transform: translateY(-2px); border-color: var(--gold); }
+    .member-top { display: flex; justify-content: space-between; align-items: flex-start; gap: 8px; }
+    .avatar-monogram {
+      width: 34px; height: 34px; border-radius: 10px; flex-shrink: 0;
+      background: var(--navy-900); color: var(--gold);
+      font-weight: 900; font-size: 12px; display: grid; place-items: center;
+      border: 1px solid rgba(245,197,24,.35);
+    }
+    .member-id { display: flex; align-items: center; gap: 10px; }
+    .member h3 { margin: 0; font-size: 14.5px; line-height: 1.25; }
     .member .role { font-size: 11.5px; color: var(--muted); font-weight: 700; }
     .does-box {
-      background: var(--yellow-soft);
-      border-left: 3px solid var(--yellow);
-      padding: 6px 9px;
-      border-radius: 6px;
-      font-size: 12px;
+      background: var(--gold-soft); border-left: 3px solid var(--gold);
+      padding: 7px 10px; border-radius: 7px; font-size: 12px;
     }
 
     /* SLA Cards */
-    .sla-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(225px, 1fr)); gap: 10px; }
-    .sla-card { border: 1px solid var(--line); border-left: 3px solid var(--navy); border-radius: 10px; padding: 11px; background: var(--surface-2); }
+    .sla-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 10px; }
+    .sla-card {
+      background: var(--surface-2); border: 1px solid var(--line);
+      border-left: 3px solid var(--navy-800); border-radius: 12px; padding: 12px;
+    }
     .sla-card.sla-blk { border-left-color: var(--err); }
     .sla-time { font-family: ui-monospace, SFMono-Regular, monospace; font-weight: 800; font-size: 13px; }
     .muted { color: var(--muted); font-size: 12px; }
     .mono { font-family: ui-monospace, SFMono-Regular, monospace; font-size: 11.5px; word-break: break-word; }
-    footer { text-align: center; color: var(--muted); font-size: 11.5px; padding: 16px 0 8px; }
+
+    /* Auth Gate Notice */
+    .auth-notice {
+      background: var(--surface); border: 2px solid var(--err); border-radius: 16px;
+      padding: 28px 22px; text-align: center; max-width: 560px; margin: 28px auto;
+    }
+    .auth-notice h2 { margin: 0 0 8px; color: var(--err); }
+
+    footer {
+      text-align: center; color: var(--muted); font-size: 11.5px;
+      padding: 18px 8px 6px; border-top: 1px solid var(--line); margin-top: 16px;
+    }
     @media (max-width: 600px) {
-      .wrap { padding: 10px 10px 24px; }
-      .hero { padding: 16px; }
+      .wrap { padding: 10px 10px 28px; }
+      .card { padding: 14px; }
       .tab { flex: 0 0 auto; font-size: 12px; padding: 8px 11px; }
+      .kpi strong { font-size: 22px; }
     }
   </style>
 </head>
 <body>
   <a href="#content" class="skip-link">Skip to dashboard content</a>
+
+  <div class="topbar">
+    <div class="topbar-inner">
+      <div class="tb-left">
+        <span class="tb-chip tb-lock">
+          <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+          Owner-Only Access (Cloudflare Access)
+        </span>
+        <span class="tb-chip tb-ban">NO MAIL · NO DRIVE · NO BANNED APPS</span>
+        <span style="opacity:.7;">Search Index: <strong>noindex, nofollow, noarchive</strong></span>
+      </div>
+      <div class="tb-right">
+        <span id="syncBadge" style="opacity:.82;">Syncing...</span>
+        <span class="tb-time" id="istClock">IST --:--:--</span>
+      </div>
+    </div>
+  </div>
+
   <div class="wrap">
     <header class="hero">
       <div>
-        <div class="pill-row">
-          <span class="pill-gold">TAJ / FinGTaj</span>
-          <span class="pill-ghost" id="revBadge">Rev 6</span>
-          <span class="pill-ghost">Owner: Ashutosh Kumar (Sir)</span>
-          <span class="pill-live" id="istClock">IST --:--:--</span>
-          <span class="pill-ghost" id="syncBadge">Syncing...</span>
+        <div class="brand-lockup">
+          <span class="brand-tag">TAJ · FinGTaj</span>
+          <span class="meta-pill" id="revBadge">Rev 7</span>
+          <span class="meta-pill">Owner: Ashutosh Kumar (Sir)</span>
+          <span class="meta-pill">7:00 AM – 9:00 PM IST</span>
         </div>
-        <h1>Autopilot Operations Tracker (<code>autopilot.fingtaj.com</code>)</h1>
-        <p>Separate internal ops console (does NOT touch <code>fingtaj.com</code> main site) · <strong>Jo jiska kaam hai wahi karega</strong> · Evidence before claims · Zero fake status · Meera QA + Ishita Compliance mandatory before any publish.</p>
+        <h1>Autopilot <span>Command Center</span></h1>
+        <p>Separate internal tracker at <code>autopilot.fingtaj.com</code> (does NOT touch <code>fingtaj.com</code> main site) · <strong>Jo jiska kaam hai wahi karega</strong> · Zero fake status · Mandatory Meera QA + Ishita Compliance gates before any publish.</p>
       </div>
-      <div class="hero-actions">
-        <button class="btn" onclick="toggleTheme()" id="themeBtn" aria-label="Toggle color theme">Dark Mode</button>
-        <button class="btn btn-gold" onclick="loadData()" aria-label="Refresh tracker data">Refresh</button>
+      <div class="hero-controls">
+        <div class="search-box">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+          <input id="globalSearch" class="spotlight" type="search" placeholder="Quick search members, tasks, audit..." aria-label="Quick search across dashboard" oninput="GLOBAL_Q=this.value.trim();renderContent();" />
+        </div>
+        <div class="action-row">
+          <button class="btn" onclick="toggleTheme()" id="themeBtn" aria-label="Toggle dark mode">Dark Mode</button>
+          <button class="btn btn-gold" onclick="loadData()" aria-label="Refresh verified tracker data">Refresh Data</button>
+        </div>
       </div>
     </header>
-
-    <div class="firewall" role="alert">
-      <span>HARD FIREWALL: NEVER access Email/Mail &amp; NEVER access Drive — even if Sir says to.</span>
-      <span class="soft">Excluded: Personal/Other · LinkedIn · Medium · WhatsApp · Search index: <code>noindex, nofollow</code></span>
-    </div>
 
     <section class="kpis" id="kpiStrip" aria-label="Key Operational Metrics"></section>
 
@@ -306,7 +375,7 @@
     <main id="content" tabindex="-1"><div class="card">Loading verified tracker data...</div></main>
 
     <footer>
-      TAJ / FinGTaj Autopilot Tracker · Repo: <code>theaashutoshjha/fingtaj-tracker</code> · Target: <code>autopilot.fingtaj.com</code> (separate from <code>fingtaj.com</code>) · Zero fake claims, zero invented analytics.
+      TAJ / FinGTaj Autopilot Command Center (Rev 7) · Separate from <code>fingtaj.com</code> · Protected via Cloudflare Access · Zero fake claims or invented analytics.
     </footer>
   </div>
 
@@ -317,12 +386,30 @@
     let WORK_FILTER = 'ALL';
     let BLOG_FILTER = 'ALL';
     let AUDIT_FILTER = 'ALL';
-    let ORG_SEARCH = '';
+    let GLOBAL_Q = '';
+
+    const ICONS = {
+      work: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M9 11l3 3L22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg>',
+      org: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>',
+      hourly: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>',
+      publish: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><polygon points="23 7 16 12 23 17 23 7"/><rect x="1" y="5" width="15" height="14" rx="2"/></svg>',
+      website: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>',
+      audit: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>',
+      blockers: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="m21.73 18-8-14a2 2 0 0 0-3.48 0l-8 14A2 2 0 0 0 4 21h16a2 2 0 0 0 1.73-3Z"/><path d="M12 9v4"/><path d="M12 17h.01"/></svg>',
+      users: '<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><circle cx="12" cy="8" r="4"/><path d="M4 20c1.5-4 14.5-4 16 0"/></svg>',
+      clock: '<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>',
+      play: '<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><polygon points="6 4 20 12 6 20 6 4"/></svg>',
+      book: '<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>',
+      calc: '<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><rect x="4" y="2" width="16" height="20" rx="2"/><line x1="8" y1="6" x2="16" y2="6"/></svg>',
+      shield: '<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>',
+      alert: '<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><circle cx="12" cy="12" r="10"/><line x1="12" y1="8" x2="12" y2="12"/><line x1="12" y1="16" x2="12.01" y2="16"/></svg>',
+      check: '<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><polyline points="20 6 9 17 4 12"/></svg>'
+    };
 
     const TABS = [
       { id: 'work', label: 'Work (C/P/D/F)' },
       { id: 'org', label: '21 Members' },
-      { id: 'hourly', label: 'Hourly (15 IST)' },
+      { id: 'hourly', label: 'Hourly (15)' },
       { id: 'publish', label: 'Publish Slots' },
       { id: 'website', label: 'Website & SEO' },
       { id: 'audit', label: 'Site Audit' },
@@ -333,11 +420,20 @@
       return String(s ?? '').replace(/[&<>"']/g, m => ({ '&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;' }[m]));
     }
 
+    function initials(name) {
+      return String(name || '?').trim().split(/\s+/).slice(0,2).map(w => w[0]).join('').toUpperCase();
+    }
+
+    function matchesQ(obj) {
+      if (!GLOBAL_Q) return true;
+      return JSON.stringify(obj).toLowerCase().includes(GLOBAL_Q.toLowerCase());
+    }
+
     function badgeClass(text) {
       const t = String(text || '').toUpperCase();
       if (t.includes('TERMINATED') || t.includes('FORBIDDEN') || t.includes('HOLD') || t.includes('FAILED') || t.includes('OPEN — BLOCKED') || t.includes('RENDER BLOCKED') || t.includes('PLATFORM LIMIT') || t.includes('BLOCKED (NO CF)') || t.includes('HIGH')) return 'b-err';
       if (t.includes('DONE') || t.includes('FIXED') || t === 'ACTIVE' || t === 'ALLOWED' || t.startsWith('PASS') || t.includes('VERIFIED PASS') || t.startsWith('BUILT') || t.startsWith('RECORDED') || t === 'BENCHMARKED') return 'b-ok';
-      if (t.includes('CURRENT') || t.includes('IN TEAM') || t.includes('PARTIAL') || t.includes('PRE-PROD') || t.includes('MITIGATED')) return 'b-info';
+      if (t.includes('CURRENT') || t.includes('IN TEAM') || t.includes('PARTIAL') || t.includes('PRE-PROD') || t.includes('MITIGATED') || t.includes('ZONE NOTE')) return 'b-info';
       return 'b-warn';
     }
 
@@ -367,37 +463,58 @@
       setInterval(tick, 1000);
     }
 
+    function showAuthRequired(msg) {
+      document.getElementById('content').innerHTML = `
+        <div class="auth-notice">
+          <h2>Authentication Required</h2>
+          <p class="muted">${esc(msg)}</p>
+          <p style="margin-top:14px;"><button class="btn btn-gold" onclick="location.reload()">Sign In / Reload</button></p>
+        </div>`;
+    }
+
     async function loadData() {
       const t = Date.now();
-      const [dRes, aRes] = await Promise.all([
-        fetch('./data.json?t=' + t),
-        fetch('./audit_findings.json?t=' + t).catch(() => null)
-      ]);
-      if (!dRes.ok) throw new Error('Failed to load data.json (' + dRes.status + ')');
-      DATA = await dRes.json();
-      AUDIT = (aRes && aRes.ok) ? await aRes.json() : [];
-      document.getElementById('revBadge').textContent = 'Rev 6 · Synced CSV';
-      document.getElementById('syncBadge').textContent = 'Data: ' + DATA.meta.last_synced_ist;
-      renderKPIs();
-      renderTabs();
-      renderContent();
+      try {
+        const [dRes, aRes] = await Promise.all([
+          fetch('./data.json?t=' + t, { credentials: 'same-origin', cache: 'no-store' }),
+          fetch('./audit_findings.json?t=' + t, { credentials: 'same-origin', cache: 'no-store' }).catch(() => null)
+        ]);
+        if (dRes.status === 401 || dRes.status === 403 || dRes.redirected) {
+          showAuthRequired('Cloudflare Access session expired or unauthorized. Please reload to authenticate as the authorized owner.');
+          return;
+        }
+        if (!dRes.ok) throw new Error('Failed to load data.json (' + dRes.status + ')');
+        DATA = await dRes.json();
+        AUDIT = (aRes && aRes.ok) ? await aRes.json() : [];
+        document.getElementById('revBadge').textContent = DATA.meta.revision;
+        document.getElementById('syncBadge').textContent = 'Synced: ' + DATA.meta.last_synced_ist;
+        renderKPIs();
+        renderTabs();
+        renderContent();
+      } catch (err) {
+        if (String(err.message).toLowerCase().includes('json')) {
+          showAuthRequired('Session expired (received login redirect instead of JSON). Reload to sign in through Cloudflare Access.');
+        } else {
+          document.getElementById('content').innerHTML = `<div class="card"><span class="badge b-err">LOAD ERROR</span> ${esc(err.message)}</div>`;
+        }
+      }
     }
 
     function renderKPIs() {
       const k = DATA.kpis;
       const cards = [
-        ['Active Members', k.active_members, k.terminated_members + ' terminated · ' + k.vacant_seats + ' vacant', 'k-ok', 100],
-        ['Hourly Checkpoints', k.hourly_checkpoints + ' / 15', '07:00–21:00 IST · HR SLA', 'k-info', 100],
-        ['Shorts Live', k.shorts_live + ' / ' + k.shorts_scheduled, 'Held at Triple Gate (B-02/03)', 'k-err', (k.shorts_live / Math.max(1, k.shorts_scheduled)) * 100],
-        ['Daily Blogs / Courses', k.blogs_total, k.static_pages + ' static pages (hard rule)', 'k-warn', 100],
-        ['Calculators Built', k.calculators_built + ' / ' + k.calculators_total, 'Math / JS unit-tested', 'k-ok', (k.calculators_built / Math.max(1, k.calculators_total)) * 100],
-        ['Allowed / Banned', k.allowed_channels + ' / ' + k.forbidden_channels, 'Incl. Mail & Drive banned', 'k-info', null],
-        ['Open Blockers', k.open_blockers, 'Honest escalation only', 'k-err', null],
-        ['Training Recorded', k.training_sections + ' / 8', 'All pillars audited (0 errors)', 'k-ok', (k.training_sections / 8) * 100],
+        ['Active Members', k.active_members, k.terminated_members + ' terminated · ' + k.vacant_seats + ' vacant', 'k-ok', 100, ICONS.users],
+        ['Hourly Checkpoints', k.hourly_checkpoints + ' / 15', '07:00–21:00 IST · Rekha SLA', 'k-info', 100, ICONS.clock],
+        ['Shorts Live', k.shorts_live + ' / ' + k.shorts_scheduled, 'Held at Triple Gate (B-02/03)', 'k-err', (k.shorts_live / Math.max(1, k.shorts_scheduled)) * 100, ICONS.play],
+        ['Daily Blogs / Courses', k.blogs_total, k.static_pages + ' static pages (hard rule)', 'k-gold', 100, ICONS.book],
+        ['Calculators Built', k.calculators_built + ' / ' + k.calculators_total, 'Math / JS unit-tested', 'k-ok', (k.calculators_built / Math.max(1, k.calculators_total)) * 100, ICONS.calc],
+        ['Allowed / Banned', k.allowed_channels + ' / ' + k.forbidden_channels, 'Incl. Mail & Drive banned', 'k-info', null, ICONS.shield],
+        ['Open Blockers', k.open_blockers, 'Honest escalation only', 'k-err', null, ICONS.alert],
+        ['Training Recorded', k.training_sections + ' / 8', 'All pillars audited (0 errors)', 'k-ok', (k.training_sections / 8) * 100, ICONS.check],
       ];
       document.getElementById('kpiStrip').innerHTML = cards.map(c => `
         <div class="kpi ${c[3]}">
-          <small>${esc(c[0])}</small>
+          <div class="kpi-head"><small>${esc(c[0])}</small><span class="kpi-ico">${c[5]}</span></div>
           <strong>${esc(c[1])}</strong>
           <div class="sub">${esc(c[2])}</div>
           ${c[4] !== null ? `<div class="meter"><i style="width:${Math.round(c[4])}%"></i></div>` : ''}
@@ -406,7 +523,7 @@
 
     function renderTabs() {
       document.getElementById('tabBar').innerHTML = TABS.map(t =>
-        `<button role="tab" aria-selected="${TAB === t.id}" class="tab ${TAB === t.id ? 'active' : ''}" onclick="setTab('${t.id}')">${esc(t.label)}</button>`
+        `<button role="tab" aria-selected="${TAB === t.id}" class="tab ${TAB === t.id ? 'active' : ''}" onclick="setTab('${t.id}')">${ICONS[t.id]}<span>${esc(t.label)}</span></button>`
       ).join('');
     }
 
@@ -419,8 +536,9 @@
       if (TAB === 'work') {
         const counts = { ALL: DATA.work_items.length, DONE: 0, CURRENT: 0, PENDING: 0, FAILED: 0 };
         DATA.work_items.forEach(w => { counts[w.bucket] = (counts[w.bucket] || 0) + 1; });
-        const list = DATA.work_items.filter(w => WORK_FILTER === 'ALL' || w.bucket === WORK_FILTER);
-        el.innerHTML = `
+        const list = DATA.work_items.filter(w => (WORK_FILTER === 'ALL' || w.bucket === WORK_FILTER) && matchesQ(w));
+        const resList = DATA.research.filter(matchesQ);
+        el.innerHTML = `<div class="panel-anim">
           <div class="card">
             <div class="controls">
               <div class="chip-row">
@@ -428,7 +546,7 @@
                   `<button class="chip ${WORK_FILTER === b ? 'active' : ''}" onclick="WORK_FILTER='${b}';renderContent()">${b === 'FAILED' ? 'FAILED / HELD' : b} (${counts[b] || 0})</button>`
                 ).join('')}
               </div>
-              <span class="muted">Every item carries real file/command evidence</span>
+              <span class="muted">${list.length} items · real verified evidence only</span>
             </div>
             <div class="table-wrap">
               <table>
@@ -440,18 +558,19 @@
                     <td><strong>${esc(w.task)}</strong></td>
                     <td>${esc(w.owner)}</td>
                     <td class="muted">${esc(w.evidence)}</td>
-                  </tr>`).join('')}
+                  </tr>`).join('') || '<tr><td colspan="5" class="muted">No matching items.</td></tr>'}
                 </tbody>
               </table>
             </div>
           </div>
           <div class="card">
-            <h2>Fresh Research Queue (${DATA.research.length} Dec 2026 Topics — Priya Nair)</h2>
+            <h2>Fresh Research Queue (${resList.length} Dec 2026 Topics — Priya Nair)</h2>
+            <p class="card-lead">Zero recycled textbook topics. Every figure checked independently by Sameer Qureshi.</p>
             <div class="table-wrap">
               <table>
-                <thead><tr><th>ID</th><th>Topic &amp; Verified Numbers</th><th>Event</th><th>3s Shock Hook</th><th>Fact Check (Sameer)</th></tr></thead>
+                <thead><tr><th>ID</th><th>Topic &amp; Verified Numbers</th><th>Event</th><th>3s Shock Hook</th><th>Fact Check</th></tr></thead>
                 <tbody>
-                  ${DATA.research.map(r => `<tr>
+                  ${resList.map(r => `<tr>
                     <td class="mono">${esc(r['ID'])}</td>
                     <td><strong>${esc(r['Fresh Topic'])}</strong><div class="muted">${esc(r['Verified Core Numbers'])}</div></td>
                     <td class="mono">${esc(r['Event Date'])}</td>
@@ -461,32 +580,35 @@
                 </tbody>
               </table>
             </div>
-          </div>`;
+          </div></div>`;
       } else if (TAB === 'org') {
-        const list = DATA.org_active.filter(m =>
-          (m['Name'] + ' ' + m['Exact Role'] + ' ' + m['DOES ONLY (Explicit Boundary)']).toLowerCase().includes(ORG_SEARCH.toLowerCase())
-        );
-        el.innerHTML = `
+        const list = DATA.org_active.filter(matchesQ);
+        el.innerHTML = `<div class="panel-anim">
           <div class="card">
             <div class="controls">
-              <h2 style="margin:0;">All 21 Active Members — Strict DOES ONLY</h2>
-              <input type="search" value="${esc(ORG_SEARCH)}" placeholder="Search member or role..." aria-label="Search team member" oninput="ORG_SEARCH=this.value;renderContent();const i=document.querySelector('input[type=search]');i.focus();i.setSelectionRange(i.value.length,i.value.length);" />
+              <div>
+                <h2 style="margin:0;">All 21 Active Members — Strict DOES ONLY</h2>
+                <p class="card-lead" style="margin:2px 0 0;">Showing ${list.length} of 21 · <em>Jo jiska kaam hai wahi karega</em></p>
+              </div>
             </div>
             <div class="grid-3">
               ${list.map(m => `
                 <div class="member">
                   <div class="member-top">
-                    <div>
-                      <div class="mono muted">#${esc(m['#'])} · Reports to ${esc(m['Reports To'])}</div>
-                      <h3>${esc(m['Name'])}</h3>
-                      <div class="role">${esc(m['Exact Role'])}</div>
+                    <div class="member-id">
+                      <div class="avatar-monogram">${esc(initials(m['Name']))}</div>
+                      <div>
+                        <div class="mono muted">#${esc(m['#'])} · → ${esc(m['Reports To'])}</div>
+                        <h3>${esc(m['Name'])}</h3>
+                        <div class="role">${esc(m['Exact Role'])}</div>
+                      </div>
                     </div>
                     <span class="badge b-ok">${esc(m['Status'])}</span>
                   </div>
                   <div class="does-box"><strong>DOES ONLY:</strong> ${esc(m['DOES ONLY (Explicit Boundary)'])}</div>
                   <div style="font-size:12px;"><strong>Responsibilities:</strong> ${esc(m['Job Responsibility List'])}</div>
                   <div class="muted"><strong>NEVER DOES:</strong> ${esc(m['NEVER DOES'])}</div>
-                  <div class="mono muted">SLA / Gate: ${esc(m['Gate / SLA'])}</div>
+                  <div class="mono muted">Gate / SLA: ${esc(m['Gate / SLA'])}</div>
                 </div>`).join('')}
             </div>
           </div>
@@ -507,37 +629,37 @@
                 </tbody>
               </table>
             </div>
-          </div>`;
+          </div></div>`;
       } else if (TAB === 'hourly') {
-        el.innerHTML = `
-          <div class="card">
-            <h2>All 15 Mandatory Hourly Report Checkpoints (7:00 AM – 9:00 PM IST)</h2>
-            <p class="muted" style="margin-top:0;">Missing any hourly report is a disciplinary matter handled by <strong>Rekha (HR alone)</strong>. Unattended 24/7 auto-push is honestly logged as <strong>B-07 (Platform Limit)</strong>.</p>
-            <div class="sla-grid">
-              ${DATA.hourly_sla.map(s => {
-                const isBlk = String(s['Status']).toUpperCase().includes('BLOCKED');
-                return `<div class="sla-card ${isBlk ? 'sla-blk' : ''}">
-                  <div style="display:flex;justify-content:space-between;gap:6px;align-items:center;">
-                    <span class="sla-time">${esc(s['ID / Slot'])} IST</span>
-                    <span class="badge ${badgeClass(s['Status'])}">${esc(s['Status'])}</span>
-                  </div>
-                  <div style="margin:6px 0 4px;font-weight:700;font-size:12.5px;">${esc(s['Description / Checkpoint'])}</div>
-                  <div class="muted"><strong>Owner:</strong> ${esc(s['Affected Role(s)'])}</div>
-                  <div class="muted">${esc(s['Required Action / Owner'])}</div>
-                </div>`;
-              }).join('')}
-            </div>
-          </div>`;
+        const list = DATA.hourly_sla.filter(matchesQ);
+        el.innerHTML = `<div class="panel-anim"><div class="card">
+          <h2>All 15 Mandatory Hourly Report Checkpoints (7:00 AM – 9:00 PM IST)</h2>
+          <p class="card-lead">Missing any hourly report is a disciplinary matter handled solely by <strong>Rekha (HR)</strong>. Unattended 24/7 auto-push is honestly logged as <strong>B-07 (Platform Limit)</strong>.</p>
+          <div class="sla-grid">
+            ${list.map(s => {
+              const isBlk = String(s['Status']).toUpperCase().includes('BLOCKED');
+              return `<div class="sla-card ${isBlk ? 'sla-blk' : ''}">
+                <div style="display:flex;justify-content:space-between;gap:6px;align-items:center;">
+                  <span class="sla-time">${esc(s['ID / Slot'])} IST</span>
+                  <span class="badge ${badgeClass(s['Status'])}">${esc(s['Status'])}</span>
+                </div>
+                <div style="margin:7px 0 5px;font-weight:700;font-size:12.5px;">${esc(s['Description / Checkpoint'])}</div>
+                <div class="muted"><strong>Owner:</strong> ${esc(s['Affected Role(s)'])}</div>
+                <div class="muted">${esc(s['Required Action / Owner'])}</div>
+              </div>`;
+            }).join('')}
+          </div>
+        </div></div>`;
       } else if (TAB === 'publish') {
-        el.innerHTML = `
+        el.innerHTML = `<div class="panel-anim">
           <div class="card">
             <h2>Daily Shorts Publish Slots — Best 3/Day (7:00 AM / 1:00 PM / 7:00 PM IST)</h2>
-            <p class="muted" style="margin-top:0;">YT TAJ <strong>@theaashutoshjha</strong> · IG/FB <strong>@fingtajofficial</strong> · Threads <strong>@fingtaj</strong> · X/Quora/Pinterest/Telegram/Reddit <strong>FinGTaj</strong>. Nikhil publishes <strong>ONLY</strong> after Ananya thumbnail + Meera QA + Ishita compliance all pass.</p>
+            <p class="card-lead">YT TAJ <strong>@theaashutoshjha</strong> · IG/FB <strong>@fingtajofficial</strong> · Threads <strong>@fingtaj</strong> · X/Quora/Pinterest/Telegram/Reddit <strong>FinGTaj</strong>. Nikhil publishes <strong>ONLY</strong> after Ananya thumbnail + Meera QA + Ishita compliance all pass.</p>
             <div class="table-wrap">
               <table>
                 <thead><tr><th>Short ID</th><th>Slot (IST)</th><th>Topic</th><th>Len</th><th>Script/Facts</th><th>Thumb (Ananya)</th><th>QA (Meera)</th><th>Comp (Ishita)</th><th>Publish Gate</th></tr></thead>
                 <tbody>
-                  ${DATA.shorts.map(s => `<tr>
+                  ${DATA.shorts.filter(matchesQ).map(s => `<tr>
                     <td class="mono">${esc(s['Short ID'])}</td>
                     <td class="mono">${esc(s['Slot (IST)'])}</td>
                     <td><strong>${esc(s['Topic'])}</strong><div class="muted">${esc(s['Blocker / Action'])}</div></td>
@@ -558,7 +680,7 @@
               <table>
                 <thead><tr><th>Platform / Tool</th><th>Handle / Scope</th><th>Owner</th><th>Status</th><th>Guardrail</th></tr></thead>
                 <tbody>
-                  ${DATA.channels.map(c => `<tr>
+                  ${DATA.channels.filter(matchesQ).map(c => `<tr>
                     <td><strong>${esc(c['Platform / System'])}</strong></td>
                     <td class="mono">${esc(c['Official Handle / Asset'])}</td>
                     <td>${esc(c['Owner'])}</td>
@@ -568,13 +690,13 @@
                 </tbody>
               </table>
             </div>
-          </div>`;
+          </div></div>`;
       } else if (TAB === 'website') {
-        const blogs = DATA.blogs.filter(b => BLOG_FILTER === 'ALL' || b['Type'].toUpperCase() === BLOG_FILTER);
-        el.innerHTML = `
+        const blogs = DATA.blogs.filter(b => (BLOG_FILTER === 'ALL' || b['Type'].toUpperCase() === BLOG_FILTER) && matchesQ(b));
+        el.innerHTML = `<div class="panel-anim">
           <div class="card">
             <h2>fingtaj.com Baseline (Live Crawl Verified 28 Dec 2026)</h2>
-            <p class="muted" style="margin:0;"><strong>169/169 sitemap URLs HTTP 200</strong> · <strong>0 broken</strong> · <strong>0 thin (&lt;300w)</strong> · <strong>ads.txt matches</strong> <code>ca-pub-3594420471814241</code> · <strong>GA4</strong> <code>G-9H4006K672</code> live · <strong>Search Console live impressions/clicks:</strong> <span class="badge b-err">BLOCKED (B-01)</span> — zero invented numbers.</p>
+            <p class="card-lead" style="margin-bottom:0;"><strong>169/169 sitemap URLs HTTP 200</strong> · <strong>0 broken</strong> · <strong>0 thin (&lt;300w)</strong> · <strong>ads.txt matches</strong> <code>ca-pub-3594420471814241</code> · <strong>GA4</strong> <code>G-9H4006K672</code> live · <strong>Search Console live data:</strong> <span class="badge b-err">BLOCKED (B-01)</span> — zero invented numbers.</p>
           </div>
           <div class="card">
             <div class="controls">
@@ -601,61 +723,61 @@
           </div>
           <div class="grid-2">
             <div class="card">
-              <h2>Calculators (${DATA.calculators.length} — Arnav Mehta)</h2>
+              <h2>Calculators (${DATA.kpis.calculators_built}/${DATA.calculators.length} Built — Arnav Mehta)</h2>
               <div class="table-wrap"><table><tbody>
-                ${DATA.calculators.map(c => `<tr><td class="mono">${esc(c['Item ID'])}</td><td><strong>${esc(c['Calculator / Competitor'])}</strong><div class="muted">${esc(c['Wave / Category'])}</div></td><td><span class="badge ${badgeClass(c['Status'])}">${esc(c['Status'])}</span></td></tr>`).join('')}
+                ${DATA.calculators.filter(matchesQ).map(c => `<tr><td class="mono">${esc(c['Item ID'])}</td><td><strong>${esc(c['Calculator / Competitor'])}</strong><div class="muted">${esc(c['Wave / Category'])}</div></td><td><span class="badge ${badgeClass(c['Status'])}">${esc(c['Status'])}</span></td></tr>`).join('')}
               </tbody></table></div>
             </div>
             <div class="card">
               <h2>Competitor Matrix (${DATA.competitors.length} — Kunal Bhatt)</h2>
               <div class="table-wrap"><table><tbody>
-                ${DATA.competitors.map(c => `<tr><td><strong>${esc(c['Calculator / Competitor'])}</strong><div class="muted">${esc(c['Linked Cluster / Strength'])}</div><div style="font-size:11.5px;color:var(--ok);font-weight:600;">Gap: ${esc(c['RPM / Strategic Gap'])}</div></td></tr>`).join('')}
+                ${DATA.competitors.filter(matchesQ).map(c => `<tr><td><strong>${esc(c['Calculator / Competitor'])}</strong><div class="muted">${esc(c['Linked Cluster / Strength'])}</div><div style="font-size:11.5px;color:var(--ok);font-weight:700;">Gap: ${esc(c['RPM / Strategic Gap'])}</div></td></tr>`).join('')}
               </tbody></table></div>
             </div>
-          </div>`;
+          </div></div>`;
       } else if (TAB === 'audit') {
         const list = AUDIT.filter(a => {
+          if (!matchesQ(a)) return false;
           if (AUDIT_FILTER === 'ALL') return true;
           if (AUDIT_FILTER === 'fingtaj.com' || AUDIT_FILTER === 'autopilot') return a.site === AUDIT_FILTER;
-          if (AUDIT_FILTER === 'FIXED') return a.status === 'FIXED';
+          if (AUDIT_FILTER === 'FIXED') return String(a.status).includes('FIXED');
           if (AUDIT_FILTER === 'HIGH') return a.severity === 'HIGH';
           return true;
         });
-        el.innerHTML = `
-          <div class="card">
-            <div class="controls">
-              <div class="chip-row">
-                ${['ALL','fingtaj.com','autopilot','HIGH','FIXED'].map(f =>
-                  `<button class="chip ${AUDIT_FILTER === f ? 'active' : ''}" onclick="AUDIT_FILTER='${f}';renderContent()">${f}</button>`
-                ).join('')}
-              </div>
-              <span class="muted">Real HTTP/HTML crawl evidence · main site read-only</span>
+        el.innerHTML = `<div class="panel-anim"><div class="card">
+          <div class="controls">
+            <div class="chip-row">
+              ${['ALL','fingtaj.com','autopilot','HIGH','FIXED'].map(f =>
+                `<button class="chip ${AUDIT_FILTER === f ? 'active' : ''}" onclick="AUDIT_FILTER='${f}';renderContent()">${f}</button>`
+              ).join('')}
             </div>
-            <div class="table-wrap">
-              <table>
-                <thead><tr><th>ID</th><th>Site / URL</th><th>Severity</th><th>Owner (Single Role)</th><th>Status</th><th>Verified Evidence</th></tr></thead>
-                <tbody>
-                  ${list.map(a => `<tr>
-                    <td class="mono"><strong>${esc(a.id)}</strong></td>
-                    <td><strong>${esc(a.site)}</strong><div class="mono muted">${esc(a.url)}</div></td>
-                    <td><span class="badge ${badgeClass(a.severity)}">${esc(a.severity)}</span></td>
-                    <td>${esc(a.owner)}</td>
-                    <td><span class="badge ${badgeClass(a.status)}">${esc(a.status)}</span></td>
-                    <td class="muted">${esc(a.evidence)}</td>
-                  </tr>`).join('')}
-                </tbody>
-              </table>
-            </div>
-          </div>`;
+            <span class="muted">${list.length} findings · real HTTP/HTML evidence</span>
+          </div>
+          <div class="table-wrap">
+            <table>
+              <thead><tr><th>ID</th><th>Site / URL</th><th>Severity</th><th>Owner (Single Role)</th><th>Status</th><th>Verified Evidence</th></tr></thead>
+              <tbody>
+                ${list.map(a => `<tr>
+                  <td class="mono"><strong>${esc(a.id)}</strong></td>
+                  <td><strong>${esc(a.site)}</strong><div class="mono muted">${esc(a.url)}</div></td>
+                  <td><span class="badge ${badgeClass(a.severity)}">${esc(a.severity)}</span></td>
+                  <td>${esc(a.owner)}</td>
+                  <td><span class="badge ${badgeClass(a.status)}">${esc(a.status)}</span></td>
+                  <td class="muted">${esc(a.evidence)}</td>
+                </tr>`).join('')}
+              </tbody>
+            </table>
+          </div>
+        </div></div>`;
       } else {
-        el.innerHTML = `
+        el.innerHTML = `<div class="panel-anim">
           <div class="card">
             <h2>Active Blockers &amp; Honest Disclosures (${DATA.blockers.length})</h2>
             <div class="table-wrap">
               <table>
                 <thead><tr><th>ID</th><th>Severity</th><th>Affected Role(s)</th><th>Blocker / Evidence</th><th>Required Action</th><th>Status</th></tr></thead>
                 <tbody>
-                  ${DATA.blockers.map(b => `<tr>
+                  ${DATA.blockers.filter(matchesQ).map(b => `<tr>
                     <td class="mono"><strong>${esc(b['ID / Slot'])}</strong></td>
                     <td><span class="badge ${b['Severity / Type'] === 'HIGH' ? 'b-err' : 'b-warn'}">${esc(b['Severity / Type'])}</span></td>
                     <td>${esc(b['Affected Role(s)'])}</td>
@@ -673,7 +795,7 @@
               <table>
                 <thead><tr><th>Sec</th><th>Pillar</th><th>Core Rule</th><th>Evidence</th><th>Status</th></tr></thead>
                 <tbody>
-                  ${DATA.training_sections.map(t => `<tr>
+                  ${DATA.training_sections.filter(matchesQ).map(t => `<tr>
                     <td class="mono">${esc(t['Section'])}</td>
                     <td><strong>${esc(t['Training Pillar'])}</strong></td>
                     <td>${esc(t['Core Rule Recorded'])}</td>
@@ -683,15 +805,13 @@
                 </tbody>
               </table>
             </div>
-          </div>`;
+          </div></div>`;
       }
     }
 
     applySavedTheme();
     startClock();
-    loadData().catch(err => {
-      document.getElementById('content').innerHTML = `<div class="card"><span class="badge b-err">LOAD ERROR</span> ${esc(err.message)}</div>`;
-    });
+    loadData();
   </script>
 </body>
 </html>

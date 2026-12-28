@@ -61,8 +61,8 @@ def main():
 
     payload = {
         "meta": {
-            "title": "TAJ / FinGTaj Online Operations Tracker",
-            "revision": "Rev 5 (GitHub Pages Live Sync)",
+            "title": "TAJ / FinGTaj Autopilot Operations Tracker",
+            "revision": "Rev 7 · Autopilot Private Console",
             "owner": "Ashutosh Kumar (Sir)",
             "working_hours": "7:00 AM – 9:00 PM IST (15 Hourly Checkpoints)",
             "last_synced_ist": now_ist,
