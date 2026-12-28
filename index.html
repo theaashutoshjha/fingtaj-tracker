@@ -1,0 +1,521 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>TAJ / FinGTaj — Online Operations Tracker (Rev 5)</title>
+  <style>
+    :root {
+      --bg: #f5f7fb;
+      --card: #ffffff;
+      --ink: #0f1b2d;
+      --muted: #52627a;
+      --line: #d9e1ec;
+      --navy: #0b1f3a;
+      --navy-2: #17355e;
+      --yellow: #f5c518;
+      --yellow-soft: #fff7d6;
+      --ok-bg: #e6f4ea;
+      --ok: #137333;
+      --warn-bg: #fef7e0;
+      --warn: #a05a00;
+      --err-bg: #fce8e6;
+      --err: #b3261e;
+      --info-bg: #e8f0fe;
+      --info: #174ea6;
+      --radius: 12px;
+    }
+    body.dark {
+      --bg: #0c1421;
+      --card: #121e31;
+      --ink: #eef3fb;
+      --muted: #9eb0c9;
+      --line: #233652;
+      --yellow-soft: #2e2609;
+      --ok-bg: #0f2c1b;
+      --ok: #6dd58c;
+      --warn-bg: #2e2307;
+      --warn: #f6c453;
+      --err-bg: #361414;
+      --err: #f28b82;
+      --info-bg: #112442;
+      --info: #8ab4f8;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
+      background: var(--bg);
+      color: var(--ink);
+      line-height: 1.45;
+      font-size: 14px;
+    }
+    .wrap { max-width: 1240px; margin: 0 auto; padding: 16px; }
+    .hero {
+      background: linear-gradient(135deg, var(--navy) 0%, var(--navy-2) 100%);
+      color: #fff;
+      border-radius: 16px;
+      padding: 18px 20px;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 14px;
+      align-items: flex-start;
+      border-bottom: 4px solid var(--yellow);
+    }
+    .brand-row { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin-bottom: 6px; }
+    .pill-gold {
+      background: var(--yellow); color: var(--navy);
+      padding: 3px 10px; border-radius: 999px; font-weight: 800; font-size: 11px; letter-spacing: .02em;
+    }
+    .pill-dark {
+      background: rgba(255,255,255,.12); color: #fff;
+      padding: 3px 10px; border-radius: 999px; font-size: 11px; font-weight: 600;
+    }
+    .hero h1 { margin: 0; font-size: 21px; letter-spacing: -.01em; }
+    .hero p { margin: 5px 0 0; font-size: 12.5px; opacity: .88; max-width: 780px; }
+    .hero-actions { display: flex; gap: 8px; flex-wrap: wrap; align-items: center; }
+    .btn {
+      border: 1px solid rgba(255,255,255,.25); background: rgba(255,255,255,.1);
+      color: #fff; padding: 7px 12px; border-radius: 8px; font-size: 12px; font-weight: 600; cursor: pointer;
+    }
+    .firewall {
+      margin-top: 12px;
+      background: var(--err-bg);
+      border: 1px solid var(--err);
+      color: var(--err);
+      border-radius: 10px;
+      padding: 9px 14px;
+      font-size: 12.5px;
+      font-weight: 600;
+    }
+    .kpis {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(145px, 1fr));
+      gap: 10px;
+      margin: 14px 0;
+    }
+    .kpi {
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      padding: 12px 13px;
+    }
+    .kpi small { color: var(--muted); font-size: 11px; font-weight: 600; display: block; }
+    .kpi strong { font-size: 22px; display: block; margin: 2px 0; font-variant-numeric: tabular-nums; }
+    .kpi span { font-size: 11px; color: var(--muted); }
+    .tabs {
+      display: flex;
+      gap: 6px;
+      overflow-x: auto;
+      white-space: nowrap;
+      border-bottom: 1px solid var(--line);
+      margin-bottom: 14px;
+      padding-bottom: 2px;
+    }
+    .tab {
+      border: none; background: transparent; color: var(--muted);
+      padding: 9px 13px; font-size: 13px; font-weight: 700; cursor: pointer;
+      border-bottom: 3px solid transparent; border-radius: 8px 8px 0 0;
+    }
+    .tab.active {
+      color: var(--ink);
+      background: var(--card);
+      border-bottom-color: var(--yellow);
+    }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      padding: 15px;
+      margin-bottom: 14px;
+    }
+    .card h2 { margin: 0 0 10px; font-size: 16px; }
+    .controls { display: flex; flex-wrap: wrap; gap: 8px; justify-content: space-between; align-items: center; margin-bottom: 10px; }
+    .chip-row { display: flex; flex-wrap: wrap; gap: 6px; }
+    .chip {
+      border: 1px solid var(--line); background: var(--bg); color: var(--ink);
+      padding: 5px 11px; border-radius: 999px; font-size: 12px; font-weight: 600; cursor: pointer;
+    }
+    .chip.active { background: var(--navy); color: #fff; border-color: var(--navy); }
+    input[type="search"] {
+      padding: 7px 11px; border: 1px solid var(--line); border-radius: 8px;
+      background: var(--bg); color: var(--ink); font-size: 12.5px; min-width: 220px;
+    }
+    .table-wrap { overflow-x: auto; }
+    table { width: 100%; border-collapse: collapse; font-size: 12.5px; min-width: 640px; }
+    th, td { padding: 8px 10px; border-bottom: 1px solid var(--line); text-align: left; vertical-align: top; }
+    th { background: var(--bg); color: var(--muted); font-size: 11px; text-transform: uppercase; letter-spacing: .04em; }
+    .badge {
+      display: inline-block; padding: 2px 8px; border-radius: 999px;
+      font-size: 11px; font-weight: 700; white-space: nowrap;
+    }
+    .b-ok { background: var(--ok-bg); color: var(--ok); }
+    .b-warn { background: var(--warn-bg); color: var(--warn); }
+    .b-err { background: var(--err-bg); color: var(--err); }
+    .b-info { background: var(--info-bg); color: var(--info); }
+    .grid-3 { display: grid; grid-template-columns: repeat(auto-fit, minmax(290px, 1fr)); gap: 10px; }
+    .member {
+      border: 1px solid var(--line); border-radius: 10px; padding: 12px; background: var(--bg);
+      display: flex; flex-direction: column; gap: 5px;
+    }
+    .member-top { display: flex; justify-content: space-between; gap: 8px; align-items: flex-start; }
+    .member h3 { margin: 0; font-size: 14px; }
+    .member .role { font-size: 11.5px; color: var(--muted); font-weight: 600; }
+    .does-box { background: var(--yellow-soft); border-left: 3px solid var(--yellow); padding: 5px 8px; border-radius: 4px; font-size: 12px; }
+    .sla-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(215px, 1fr)); gap: 9px; }
+    .sla-card { border: 1px solid var(--line); border-radius: 10px; padding: 10px; background: var(--bg); }
+    .sla-time { font-family: ui-monospace, SFMono-Regular, monospace; font-weight: 800; font-size: 13px; }
+    .muted { color: var(--muted); font-size: 12px; }
+    .mono { font-family: ui-monospace, SFMono-Regular, monospace; font-size: 11.5px; }
+    footer { text-align: center; color: var(--muted); font-size: 11.5px; padding: 14px 0 24px; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header class="hero">
+      <div>
+        <div class="brand-row">
+          <span class="pill-gold">TAJ / FinGTaj</span>
+          <span class="pill-dark" id="revBadge">Rev 5</span>
+          <span class="pill-dark">Owner: Ashutosh Kumar (Sir)</span>
+          <span class="pill-dark" id="syncBadge">Loading sync time...</span>
+        </div>
+        <h1>Online Operations Tracker &amp; Quality Gate Console</h1>
+        <p>Synced directly from master tracker CSVs · <strong>Jo jiska kaam hai wahi karega</strong> · Zero fake status · Evidence before claims · Mandatory Meera QA + Ishita Compliance gates before any publish.</p>
+      </div>
+      <div class="hero-actions">
+        <button class="btn" onclick="toggleTheme()" id="themeBtn">Dark Mode</button>
+        <button class="btn" onclick="loadData()">Refresh Data</button>
+      </div>
+    </header>
+
+    <div class="firewall">
+      ABSOLUTE FIREWALL: NEVER access Email/Mail &amp; NEVER access Drive (even if Sir says to). Zero personal/other accounts, LinkedIn, Medium, or WhatsApp.
+    </div>
+
+    <section class="kpis" id="kpiStrip"></section>
+
+    <nav class="tabs" id="tabBar"></nav>
+
+    <main id="content"><div class="card">Loading live tracker data...</div></main>
+
+    <footer>
+      TAJ / FinGTaj Operations Tracker · Published via GitHub Pages (<code>theaashutoshjha/fingtaj-tracker</code>) · Zero fake claims, zero invented analytics.
+    </footer>
+  </div>
+
+  <script>
+    let DATA = null;
+    let TAB = 'work';
+    let WORK_FILTER = 'ALL';
+    let BLOG_FILTER = 'ALL';
+    let ORG_SEARCH = '';
+
+    const TABS = [
+      { id: 'work', label: 'Current / Pending / Done / Failed' },
+      { id: 'org', label: 'All 21 Members (DOES ONLY)' },
+      { id: 'hourly', label: 'Hourly Report (7AM–9PM IST)' },
+      { id: 'publish', label: 'Publish Status (YT / IG / FB)' },
+      { id: 'website', label: 'Website, 20 Blogs & Indexing' },
+      { id: 'blockers', label: 'Blockers & Training (8/8)' },
+    ];
+
+    function esc(s) {
+      return String(s ?? '').replace(/[&<>"']/g, m => ({ '&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;' }[m]));
+    }
+
+    function badgeClass(text) {
+      const t = String(text || '').toUpperCase();
+      if (t.includes('TERMINATED') || t.includes('FORBIDDEN') || t.includes('HOLD') || t.includes('FAILED') || t.includes('OPEN — BLOCKED') || t.includes('RENDER BLOCKED') || t.includes('PLATFORM LIMIT')) return 'b-err';
+      if (t.includes('DONE') || t === 'ACTIVE' || t === 'ALLOWED' || t.startsWith('PASS') || t.startsWith('BUILT') || t.startsWith('RECORDED') || t === 'BENCHMARKED') return 'b-ok';
+      if (t.includes('CURRENT') || t.includes('IN TEAM') || t.includes('PARTIAL') || t.includes('PRE-PROD')) return 'b-info';
+      return 'b-warn';
+    }
+
+    function toggleTheme() {
+      document.body.classList.toggle('dark');
+      document.getElementById('themeBtn').textContent = document.body.classList.contains('dark') ? 'Light Mode' : 'Dark Mode';
+    }
+
+    async function loadData() {
+      const res = await fetch('./data.json?t=' + Date.now());
+      if (!res.ok) throw new Error('Failed to load data.json (' + res.status + ')');
+      DATA = await res.json();
+      document.getElementById('revBadge').textContent = DATA.meta.revision;
+      document.getElementById('syncBadge').textContent = 'Synced: ' + DATA.meta.last_synced_ist;
+      renderKPIs();
+      renderTabs();
+      renderContent();
+    }
+
+    function renderKPIs() {
+      const k = DATA.kpis;
+      const cards = [
+        ['Active Members', k.active_members, '1 terminated · ' + k.vacant_seats + ' vacant'],
+        ['Hourly Checkpoints', k.hourly_checkpoints, '7:00 AM–9:00 PM IST'],
+        ['Shorts Live (YT/IG/FB)', k.shorts_live + ' / ' + k.shorts_scheduled, 'Held at Triple Gate'],
+        ['Daily Blogs / Courses', k.blogs_total, k.static_pages + ' static pages'],
+        ['Calculators Built', k.calculators_built + ' / ' + k.calculators_total, 'Math/JS verified'],
+        ['Allowed / Banned', k.allowed_channels + ' / ' + k.forbidden_channels, 'Incl. Mail & Drive'],
+        ['Open Blockers', k.open_blockers, 'Honest escalation'],
+        ['Training Recorded', k.training_sections + ' / 8', 'Zero fake claims'],
+      ];
+      document.getElementById('kpiStrip').innerHTML = cards.map(c =>
+        `<div class="kpi"><small>${esc(c[0])}</small><strong>${esc(c[1])}</strong><span>${esc(c[2])}</span></div>`
+      ).join('');
+    }
+
+    function renderTabs() {
+      document.getElementById('tabBar').innerHTML = TABS.map(t =>
+        `<button class="tab ${TAB === t.id ? 'active' : ''}" onclick="setTab('${t.id}')">${esc(t.label)}</button>`
+      ).join('');
+    }
+
+    function setTab(id) { TAB = id; renderTabs(); renderContent(); }
+
+    function renderContent() {
+      const el = document.getElementById('content');
+      if (!DATA) return;
+
+      if (TAB === 'work') {
+        const counts = { ALL: DATA.work_items.length, DONE: 0, CURRENT: 0, PENDING: 0, FAILED: 0 };
+        DATA.work_items.forEach(w => { counts[w.bucket] = (counts[w.bucket] || 0) + 1; });
+        const list = DATA.work_items.filter(w => WORK_FILTER === 'ALL' || w.bucket === WORK_FILTER);
+        el.innerHTML = `
+          <div class="card">
+            <div class="controls">
+              <div class="chip-row">
+                ${['ALL','DONE','CURRENT','PENDING','FAILED'].map(b =>
+                  `<button class="chip ${WORK_FILTER === b ? 'active' : ''}" onclick="WORK_FILTER='${b}';renderContent()">${b === 'FAILED' ? 'FAILED / HELD' : b} (${counts[b] || 0})</button>`
+                ).join('')}
+              </div>
+              <span class="muted">Honest evidence on every item — zero fake completion</span>
+            </div>
+            <div class="table-wrap">
+              <table>
+                <thead><tr><th>ID</th><th>Status</th><th>Task / Deliverable</th><th>Owner</th><th>Evidence</th></tr></thead>
+                <tbody>
+                  ${list.map(w => `<tr>
+                    <td class="mono">${esc(w.id)}</td>
+                    <td><span class="badge ${badgeClass(w.bucket === 'FAILED' ? 'FAILED' : w.bucket)}">${esc(w.bucket === 'FAILED' ? 'FAILED / HELD' : w.bucket)}</span></td>
+                    <td><strong>${esc(w.task)}</strong></td>
+                    <td>${esc(w.owner)}</td>
+                    <td class="muted">${esc(w.evidence)}</td>
+                  </tr>`).join('')}
+                </tbody>
+              </table>
+            </div>
+          </div>
+          <div class="card">
+            <h2>Fresh Research Queue (${DATA.research.length} Dec 2026 Topics — Priya Nair)</h2>
+            <div class="table-wrap">
+              <table>
+                <thead><tr><th>ID</th><th>Topic</th><th>Event Date</th><th>3s Hook</th><th>Fact Check (Sameer)</th></tr></thead>
+                <tbody>
+                  ${DATA.research.map(r => `<tr>
+                    <td class="mono">${esc(r['ID'])}</td>
+                    <td><strong>${esc(r['Fresh Topic'])}</strong><div class="muted">${esc(r['Verified Core Numbers'])}</div></td>
+                    <td class="mono">${esc(r['Event Date'])}</td>
+                    <td>${esc(r['3s Shock Hook'])}</td>
+                    <td><span class="badge ${badgeClass(r['Sameer Fact Check'])}">${esc(r['Sameer Fact Check'])}</span></td>
+                  </tr>`).join('')}
+                </tbody>
+              </table>
+            </div>
+          </div>`;
+      } else if (TAB === 'org') {
+        const list = DATA.org_active.filter(m =>
+          (m['Name'] + ' ' + m['Exact Role'] + ' ' + m['DOES ONLY (Explicit Boundary)']).toLowerCase().includes(ORG_SEARCH.toLowerCase())
+        );
+        el.innerHTML = `
+          <div class="card">
+            <div class="controls">
+              <h2 style="margin:0;">All 21 Active Members — Explicit DOES ONLY Boundary</h2>
+              <input type="search" value="${esc(ORG_SEARCH)}" placeholder="Search member or role..." oninput="ORG_SEARCH=this.value;renderContent();const i=document.querySelector('input[type=search]');i.focus();i.setSelectionRange(i.value.length,i.value.length);" />
+            </div>
+            <div class="grid-3">
+              ${list.map(m => `
+                <div class="member">
+                  <div class="member-top">
+                    <div>
+                      <div class="mono muted">#${esc(m['#'])} · Reports to ${esc(m['Reports To'])}</div>
+                      <h3>${esc(m['Name'])}</h3>
+                      <div class="role">${esc(m['Exact Role'])}</div>
+                    </div>
+                    <span class="badge b-ok">${esc(m['Status'])}</span>
+                  </div>
+                  <div class="does-box"><strong>DOES ONLY:</strong> ${esc(m['DOES ONLY (Explicit Boundary)'])}</div>
+                  <div style="font-size:12px;"><strong>Responsibilities:</strong> ${esc(m['Job Responsibility List'])}</div>
+                  <div class="muted"><strong>NEVER DOES:</strong> ${esc(m['NEVER DOES'])}</div>
+                  <div class="mono muted">SLA / Gate: ${esc(m['Gate / SLA'])}</div>
+                </div>`).join('')}
+            </div>
+          </div>
+          <div class="card">
+            <h2>Terminated &amp; Vacant Seat Log (HR: Rekha Alone)</h2>
+            <div class="table-wrap">
+              <table>
+                <thead><tr><th>Code</th><th>Person</th><th>Former Role</th><th>Status</th><th>Detail</th><th>Updated</th></tr></thead>
+                <tbody>
+                  ${DATA.org_terminated.map(t => `<tr>
+                    <td class="mono">${esc(t['#'])}</td>
+                    <td><strong>${esc(t['Name'])}</strong></td>
+                    <td>${esc(t['Exact Role'])}</td>
+                    <td><span class="badge ${badgeClass(t['Status'])}">${esc(t['Status'])}</span></td>
+                    <td>${esc(t['Job Responsibility List'])}</td>
+                    <td class="mono">${esc(t['Gate / SLA'])}</td>
+                  </tr>`).join('')}
+                </tbody>
+              </table>
+            </div>
+          </div>`;
+      } else if (TAB === 'hourly') {
+        el.innerHTML = `
+          <div class="card">
+            <h2>All 15 Mandatory Hourly Report Checkpoints (7:00 AM – 9:00 PM IST)</h2>
+            <p class="muted" style="margin-top:0;">Every hour during working hours is mandatory. Missing any hourly report is a disciplinary matter handled by <strong>Rekha (HR alone)</strong>. Unattended 24/7 auto-push is honestly flagged as <strong>B-07 (Platform Limit)</strong>.</p>
+            <div class="sla-grid">
+              ${DATA.hourly_sla.map(s => `
+                <div class="sla-card">
+                  <div style="display:flex;justify-content:space-between;gap:6px;align-items:center;">
+                    <span class="sla-time">${esc(s['ID / Slot'])} IST</span>
+                    <span class="badge ${badgeClass(s['Status'])}">${esc(s['Status'])}</span>
+                  </div>
+                  <div style="margin:6px 0 4px;font-weight:600;font-size:12.5px;">${esc(s['Description / Checkpoint'])}</div>
+                  <div class="muted"><strong>Owner:</strong> ${esc(s['Affected Role(s)'])}</div>
+                  <div class="muted">${esc(s['Required Action / Owner'])}</div>
+                </div>`).join('')}
+            </div>
+          </div>`;
+      } else if (TAB === 'publish') {
+        el.innerHTML = `
+          <div class="card">
+            <h2>Daily Shorts Publish Slots — Best 3/Day (7:00 AM / 1:00 PM / 7:00 PM IST)</h2>
+            <p class="muted" style="margin-top:0;">YouTube TAJ <strong>@theaashutoshjha</strong> · IG/FB <strong>@fingtajofficial</strong> · Threads <strong>@fingtaj</strong> · X/Quora/Pinterest/Telegram/Reddit <strong>FinGTaj</strong>. Nikhil publishes <strong>ONLY</strong> after Ananya thumbnail + Meera QA + Ishita compliance all pass.</p>
+            <div class="table-wrap">
+              <table>
+                <thead><tr><th>Short ID</th><th>Slot (IST)</th><th>Topic</th><th>Len</th><th>Script/Facts</th><th>Thumb (Ananya)</th><th>QA (Meera)</th><th>Comp (Ishita)</th><th>Publish Gate</th></tr></thead>
+                <tbody>
+                  ${DATA.shorts.map(s => `<tr>
+                    <td class="mono">${esc(s['Short ID'])}</td>
+                    <td class="mono">${esc(s['Slot (IST)'])}</td>
+                    <td><strong>${esc(s['Topic'])}</strong><div class="muted">${esc(s['Blocker / Action'])}</div></td>
+                    <td>${esc(s['Len (s)'])}s</td>
+                    <td><span class="badge ${badgeClass(s['Script + Facts (Arjun/Sameer)'])}">${esc(s['Script + Facts (Arjun/Sameer)'])}</span></td>
+                    <td><span class="badge ${badgeClass(s['Gate 1: Thumbnail (Ananya)'])}">${esc(s['Gate 1: Thumbnail (Ananya)'])}</span></td>
+                    <td><span class="badge ${badgeClass(s['Gate 2: QA Checker (Meera Joshi)'])}">${esc(s['Gate 2: QA Checker (Meera Joshi)'])}</span></td>
+                    <td><span class="badge ${badgeClass(s['Gate 3: Compliance (Ishita Sharma)'])}">${esc(s['Gate 3: Compliance (Ishita Sharma)'])}</span></td>
+                    <td><span class="badge b-err">HOLD — GATE INCOMPLETE</span></td>
+                  </tr>`).join('')}
+                </tbody>
+              </table>
+            </div>
+          </div>
+          <div class="card">
+            <h2>Approved Properties (${DATA.kpis.allowed_channels}) vs Hard Firewall (${DATA.kpis.forbidden_channels})</h2>
+            <div class="table-wrap">
+              <table>
+                <thead><tr><th>Platform / Tool</th><th>Handle / Scope</th><th>Owner</th><th>Status</th><th>Guardrail</th></tr></thead>
+                <tbody>
+                  ${DATA.channels.map(c => `<tr>
+                    <td><strong>${esc(c['Platform / System'])}</strong></td>
+                    <td class="mono">${esc(c['Official Handle / Asset'])}</td>
+                    <td>${esc(c['Owner'])}</td>
+                    <td><span class="badge ${badgeClass(c['Policy Status'])}">${esc(c['Policy Status'])}</span></td>
+                    <td class="muted">${esc(c['Rule / Guardrail'])}</td>
+                  </tr>`).join('')}
+                </tbody>
+              </table>
+            </div>
+          </div>`;
+      } else if (TAB === 'website') {
+        const blogs = DATA.blogs.filter(b => BLOG_FILTER === 'ALL' || b['Type'].toUpperCase() === BLOG_FILTER);
+        el.innerHTML = `
+          <div class="card">
+            <h2>Website (fingtaj.com), Google Analytics &amp; Search Console Indexing</h2>
+            <p class="muted" style="margin:0;"><strong>Major Goal:</strong> Google AdSense approval · <strong>SEO/GEO:</strong> Yash Thakur · <strong>Dev &amp; Calculators:</strong> Arnav Mehta · <strong>Data/Competitors:</strong> Kunal Bhatt · <strong>Live GA4 / GSC Indexing Status:</strong> <span class="badge b-err">BLOCKED (B-01 — No Connector)</span> — Real impressions/clicks cannot be read yet; <strong>zero invented numbers</strong>.</p>
+          </div>
+          <div class="card">
+            <div class="controls">
+              <div class="chip-row">
+                ${['ALL','BLOG','COURSE'].map(t => `<button class="chip ${BLOG_FILTER === t ? 'active' : ''}" onclick="BLOG_FILTER='${t}';renderContent()">${t} (${t === 'ALL' ? DATA.blogs.length : DATA.blogs.filter(b => b['Type'].toUpperCase() === t).length})</button>`).join('')}
+              </div>
+              <span class="badge b-ok">0 Static Pages (Hard Rule)</span>
+            </div>
+            <div class="table-wrap">
+              <table>
+                <thead><tr><th>ID</th><th>Type</th><th>Title</th><th>Linked Calculator</th><th>QA / Draft</th><th>CMS / GSC Indexing</th></tr></thead>
+                <tbody>
+                  ${blogs.map(b => `<tr>
+                    <td class="mono">${esc(b['Post ID'])}</td>
+                    <td>${esc(b['Type'])}</td>
+                    <td><strong>${esc(b['Title (<=60 chars)'])}</strong><div class="muted">${esc(b['Primary Keyword / GEO Intent'])} · ${esc(b['Primary Citation'])}</div></td>
+                    <td>${esc(b['Linked Calculator'])}</td>
+                    <td><span class="badge ${badgeClass(b['Meera QA / Ishita Comp'])}">${esc(b['Meera QA / Ishita Comp'])}</span></td>
+                    <td><span class="badge b-err">${esc(b['CMS / GSC Indexing Status'])}</span></td>
+                  </tr>`).join('')}
+                </tbody>
+              </table>
+            </div>
+          </div>
+          <div class="grid-3">
+            <div class="card">
+              <h2>Calculators (${DATA.calculators.length})</h2>
+              <div class="table-wrap"><table><tbody>
+                ${DATA.calculators.map(c => `<tr><td class="mono">${esc(c['Item ID'])}</td><td><strong>${esc(c['Calculator / Competitor'])}</strong><div class="muted">${esc(c['Wave / Category'])}</div></td><td><span class="badge ${badgeClass(c['Status'])}">${esc(c['Status'])}</span></td></tr>`).join('')}
+              </tbody></table></div>
+            </div>
+            <div class="card">
+              <h2>Competitor Matrix (${DATA.competitors.length} — Kunal Bhatt)</h2>
+              <div class="table-wrap"><table><tbody>
+                ${DATA.competitors.map(c => `<tr><td><strong>${esc(c['Calculator / Competitor'])}</strong><div class="muted">${esc(c['Linked Cluster / Strength'])}</div><div style="font-size:11.5px;color:var(--ok);">Gap: ${esc(c['RPM / Strategic Gap'])}</div></td></tr>`).join('')}
+              </tbody></table></div>
+            </div>
+          </div>`;
+      } else {
+        el.innerHTML = `
+          <div class="card">
+            <h2>Active Blockers &amp; Honest Disclosures (${DATA.blockers.length})</h2>
+            <div class="table-wrap">
+              <table>
+                <thead><tr><th>ID</th><th>Severity</th><th>Affected Role(s)</th><th>Blocker / Evidence</th><th>Required Action</th><th>Status</th></tr></thead>
+                <tbody>
+                  ${DATA.blockers.map(b => `<tr>
+                    <td class="mono"><strong>${esc(b['ID / Slot'])}</strong></td>
+                    <td><span class="badge ${b['Severity / Type'] === 'HIGH' ? 'b-err' : 'b-warn'}">${esc(b['Severity / Type'])}</span></td>
+                    <td>${esc(b['Affected Role(s)'])}</td>
+                    <td>${esc(b['Description / Checkpoint'])}</td>
+                    <td class="muted">${esc(b['Required Action / Owner'])}</td>
+                    <td><span class="badge ${badgeClass(b['Status'])}">${esc(b['Status'])}</span></td>
+                  </tr>`).join('')}
+                </tbody>
+              </table>
+            </div>
+          </div>
+          <div class="card">
+            <h2>Permanent Complete Training Checklist (${DATA.training_sections.length} / 8)</h2>
+            <div class="table-wrap">
+              <table>
+                <thead><tr><th>Sec</th><th>Pillar</th><th>Core Rule</th><th>Evidence</th><th>Status</th></tr></thead>
+                <tbody>
+                  ${DATA.training_sections.map(t => `<tr>
+                    <td class="mono">${esc(t['Section'])}</td>
+                    <td><strong>${esc(t['Training Pillar'])}</strong></td>
+                    <td>${esc(t['Core Rule Recorded'])}</td>
+                    <td class="muted">${esc(t['Primary Evidence File'])}</td>
+                    <td><span class="badge b-ok">${esc(t['Record Status'])}</span></td>
+                  </tr>`).join('')}
+                </tbody>
+              </table>
+            </div>
+          </div>`;
+      }
+    }
+
+    loadData().catch(err => {
+      document.getElementById('content').innerHTML = `<div class="card"><span class="badge b-err">LOAD ERROR</span> ${esc(err.message)}</div>`;
+    });
+  </script>
+</body>
+</html>
