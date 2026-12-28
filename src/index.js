@@ -263,17 +263,28 @@ function renderLoginPage(errorMsg = "", statusCode = 200) {
       <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
       TAJ · FinGTaj Private
     </div>
-    <h1>Autopilot <span>Command Center</span></h1>
-    <p>Owner-only operations console. Enter the access passphrase configured in Cloudflare Worker Secrets to continue.</p>
+    <svg width="100%" height="68" viewBox="0 0 320 68" aria-hidden="true" style="margin-bottom:12px;">
+      <rect x="0" y="0" width="320" height="68" rx="12" fill="rgba(5,13,26,0.6)" stroke="rgba(245,197,24,0.22)"/>
+      <circle cx="38" cy="34" r="19" fill="none" stroke="rgba(255,255,255,0.12)" stroke-width="5"/>
+      <circle cx="38" cy="34" r="19" fill="none" stroke="#f5c518" stroke-width="5" stroke-dasharray="84 120" stroke-linecap="round" transform="rotate(-90 38 34)"/>
+      <rect x="82" y="38" width="14" height="16" rx="3" fill="rgba(255,255,255,0.2)"/>
+      <rect x="104" y="28" width="14" height="26" rx="3" fill="#f5c518"/>
+      <rect x="126" y="32" width="14" height="22" rx="3" fill="rgba(255,255,255,0.25)"/>
+      <rect x="148" y="18" width="14" height="36" rx="3" fill="#f5c518"/>
+      <path d="M186 44 L214 30 L240 36 L270 18 L298 22" fill="none" stroke="#34d37d" stroke-width="2.5" stroke-linecap="round"/>
+      <circle cx="298" cy="22" r="4" fill="#34d37d"/>
+    </svg>
+    <h1>Autopilot <span>Deck</span></h1>
+    <p>Owner access only.</p>
     ${errBlock}
     <form method="POST" action="/login" autocomplete="off">
-      <label for="pw">Access Passphrase</label>
-      <input id="pw" name="password" type="password" required autofocus autocomplete="current-password" placeholder="Enter passphrase" />
-      <button type="submit">Unlock Console</button>
+      <label for="pw">Passphrase</label>
+      <input id="pw" name="password" type="password" required autofocus autocomplete="current-password" placeholder="••••••••••••" />
+      <button type="submit">Unlock</button>
     </form>
     <div class="meta">
-      <span>Protected · HMAC-SHA256</span>
-      <span>noindex · fail-closed</span>
+      <span>HMAC-SHA256</span>
+      <span>FAIL-CLOSED · NOINDEX</span>
     </div>
   </main>
 </body>

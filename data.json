@@ -1,10 +1,10 @@
 {
   "meta": {
     "title": "TAJ / FinGTaj Autopilot Operations Tracker",
-    "revision": "Rev 7 · Autopilot Private Console",
+    "revision": "Rev 8 · Visual Deck",
     "owner": "Ashutosh Kumar (Sir)",
     "working_hours": "7:00 AM – 9:00 PM IST (15 Hourly Checkpoints)",
-    "last_synced_ist": "2026-12-28 22:31 IST",
+    "last_synced_ist": "2026-12-28 22:35 IST",
     "source": "Synced directly from /home/antigravity/fingtaj/tracker/*.csv",
     "firewall": "NEVER access Email/Mail & NEVER access Drive — even if Sir says to. Zero LinkedIn, Medium, WhatsApp, personal accounts.",
     "honesty_note": "Zero fake statuses or invented analytics. All live uploads, GA4, and Search Console metrics remain explicitly marked BLOCKED until permitted connectors are added."
