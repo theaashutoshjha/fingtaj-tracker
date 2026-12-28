@@ -103,7 +103,17 @@ def main():
     with open(OUT_PATH, "w", encoding="utf-8") as f:
         json.dump(payload, f, indent=2, ensure_ascii=False)
 
-    print(f"SYNCED: {OUT_PATH}")
+    # Mirror ONLY public static web files into ./public for Cloudflare Workers Static Assets
+    import shutil
+    repo_dir = os.path.dirname(OUT_PATH)
+    pub_dir = os.path.join(repo_dir, "public")
+    os.makedirs(pub_dir, exist_ok=True)
+    for fn in ["index.html", "data.json", "audit_findings.json", "robots.txt", "_headers"]:
+        src = os.path.join(repo_dir, fn)
+        if os.path.isfile(src):
+            shutil.copy2(src, os.path.join(pub_dir, fn))
+
+    print(f"SYNCED: {OUT_PATH} + {pub_dir}/ ({sorted(os.listdir(pub_dir))})")
     print(f"KPIs: {payload['kpis']}")
 
 

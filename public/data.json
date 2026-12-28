@@ -1,0 +1,1452 @@
+{
+  "meta": {
+    "title": "TAJ / FinGTaj Online Operations Tracker",
+    "revision": "Rev 5 (GitHub Pages Live Sync)",
+    "owner": "Ashutosh Kumar (Sir)",
+    "working_hours": "7:00 AM – 9:00 PM IST (15 Hourly Checkpoints)",
+    "last_synced_ist": "2026-12-28 22:15 IST",
+    "source": "Synced directly from /home/antigravity/fingtaj/tracker/*.csv",
+    "firewall": "NEVER access Email/Mail & NEVER access Drive — even if Sir says to. Zero LinkedIn, Medium, WhatsApp, personal accounts.",
+    "honesty_note": "Zero fake statuses or invented analytics. All live uploads, GA4, and Search Console metrics remain explicitly marked BLOCKED until permitted connectors are added."
+  },
+  "kpis": {
+    "active_members": 21,
+    "terminated_members": 1,
+    "vacant_seats": 1,
+    "hourly_checkpoints": 15,
+    "shorts_live": 0,
+    "shorts_scheduled": 3,
+    "blogs_total": 20,
+    "static_pages": 0,
+    "calculators_built": 3,
+    "calculators_total": 8,
+    "allowed_channels": 10,
+    "forbidden_channels": 6,
+    "open_blockers": 5,
+    "training_sections": 8
+  },
+  "org_active": [
+    {
+      "#": "1",
+      "Name": "Sanjay Nayar",
+      "Exact Role": "Business Strategist (Top)",
+      "Reports To": "Ashutosh Kumar (Sir)",
+      "DOES ONLY (Explicit Boundary)": "Strategy only",
+      "Job Responsibility List": "Sets TAJ/FinGTaj strategy himself; defines YT, AdSense & channel growth pillars; reviews strategic pivots",
+      "Status": "ACTIVE",
+      "NEVER DOES": "No production, mgmt, HR, or data",
+      "Gate / SLA": "Strategy Only"
+    },
+    {
+      "#": "2",
+      "Name": "Rohan",
+      "Exact Role": "PA",
+      "Reports To": "Sanjay Nayar / Sir",
+      "DOES ONLY (Explicit Boundary)": "PA only",
+      "Job Responsibility List": "Executive scheduling (7AM–9PM IST); filters noise; routes blockers only to Sir; relays approvals to single owners",
+      "Status": "ACTIVE",
+      "NEVER DOES": "No strategy, production, HR, mail, or Drive",
+      "Gate / SLA": "Blocker Route"
+    },
+    {
+      "#": "3",
+      "Name": "Vikram Mehta",
+      "Exact Role": "Team Manager",
+      "Reports To": "Sanjay Nayar",
+      "DOES ONLY (Explicit Boundary)": "Manager QA/publish check only",
+      "Job Responsibility List": "Coordinates 18 reports; verifies QA/Compliance gates intact before publish; signs off status & flags blockers",
+      "Status": "ACTIVE",
+      "NEVER DOES": "No production work; no HR firing",
+      "Gate / SLA": "Mgmt Check"
+    },
+    {
+      "#": "4",
+      "Name": "Priya Nair",
+      "Exact Role": "Researcher",
+      "Reports To": "Vikram Mehta",
+      "DOES ONLY (Explicit Boundary)": "Research only",
+      "Job Responsibility List": "Finds fresh daily topics only (never old); logs sources, dates & shock-hook angles in Research Queue",
+      "Status": "ACTIVE",
+      "NEVER DOES": "No scripting, fact sign-off, editing, publish, HR",
+      "Gate / SLA": "07:00 IST"
+    },
+    {
+      "#": "5",
+      "Name": "Arjun Malhotra",
+      "Exact Role": "Script",
+      "Reports To": "Vikram Mehta",
+      "DOES ONLY (Explicit Boundary)": "Script only",
+      "Job Responsibility List": "Writes 30–60s Shorts scripts, 3s shock hook, 1 simple point, clause-by-clause white-BG 3D visual cues",
+      "Status": "ACTIVE",
+      "NEVER DOES": "No research, fact-check, video, thumbnail, publish",
+      "Gate / SLA": "09:00 IST"
+    },
+    {
+      "#": "6",
+      "Name": "Sameer Qureshi",
+      "Exact Role": "Fact Checker",
+      "Reports To": "Vikram Mehta",
+      "DOES ONLY (Explicit Boundary)": "Fact checking only",
+      "Job Responsibility List": "Verifies every number/date/circular vs primary sources; checks math; flags gaps honestly; PASS/PARTIAL/FAIL",
+      "Status": "ACTIVE",
+      "NEVER DOES": "No scripting, compliance, editing, dev, publish",
+      "Gate / SLA": "Pre-Prod Gate"
+    },
+    {
+      "#": "7",
+      "Name": "Kavya Reddy",
+      "Exact Role": "Content Strategist",
+      "Reports To": "Vikram Mehta",
+      "DOES ONLY (Explicit Boundary)": "Content strategy only",
+      "Job Responsibility List": "Plans 3 daily Shorts slots (7AM/1PM/7PM IST) & 20 daily blogs/courses (never pages); maps calculators & channels",
+      "Status": "ACTIVE",
+      "NEVER DOES": "No scripting, editing, coding, analytics, publish",
+      "Gate / SLA": "Calendar Lock"
+    },
+    {
+      "#": "8",
+      "Name": "Kabir Singh",
+      "Exact Role": "Video",
+      "Reports To": "Vikram Mehta",
+      "DOES ONLY (Explicit Boundary)": "Video only",
+      "Job Responsibility List": "Produces 9:16 pure white-BG 3D visual assets per clause; ZERO human/avatar/face; delivers renders to Aditya",
+      "Status": "ACTIVE",
+      "NEVER DOES": "No scripting, final editing, motion, thumb, QA, publish",
+      "Gate / SLA": "10:00 IST"
+    },
+    {
+      "#": "9",
+      "Name": "Aditya Rao",
+      "Exact Role": "Editor",
+      "Reports To": "Vikram Mehta",
+      "DOES ONLY (Explicit Boundary)": "Editing only",
+      "Job Responsibility List": "Edits to 30–60s, locks exact A/V sync, places exact yellow/navy TAJ logo, mixes audio/SFX, exports master MP4",
+      "Status": "ACTIVE",
+      "NEVER DOES": "No scripting, 3D scene build, thumb, QA, publish",
+      "Gate / SLA": "11:00 IST"
+    },
+    {
+      "#": "10",
+      "Name": "Ananya Iyer",
+      "Exact Role": "Thumbnail",
+      "Reports To": "Vikram Mehta",
+      "DOES ONLY (Explicit Boundary)": "Thumbnail only",
+      "Job Responsibility List": "Designs high-CTR white-BG 3D thumbnails (zero faces) with exact yellow/navy TAJ logo (never substitute/altered)",
+      "Status": "ACTIVE",
+      "NEVER DOES": "No video edit, motion, scripting, QA, publish",
+      "Gate / SLA": "GATE 1: Thumb"
+    },
+    {
+      "#": "11",
+      "Name": "Manav Kapoor",
+      "Exact Role": "Motion",
+      "Reports To": "Vikram Mehta",
+      "DOES ONLY (Explicit Boundary)": "Motion only",
+      "Job Responsibility List": "Creates 3D kinetic text, number animations, progress arcs & transitions on white BG matched to clause timecodes",
+      "Status": "ACTIVE",
+      "NEVER DOES": "No scripting, thumbnail, final edit, QA, publish",
+      "Gate / SLA": "10:00 IST"
+    },
+    {
+      "#": "12",
+      "Name": "Meera Joshi",
+      "Exact Role": "Checker (QA)",
+      "Reports To": "Vikram Mehta",
+      "DOES ONLY (Explicit Boundary)": "Checker/QA gate only",
+      "Job Responsibility List": "Mandatory independent QA on hook, length, white BG, no face, sync, exact logo & verified assets; holds failures",
+      "Status": "ACTIVE",
+      "NEVER DOES": "Never creates/edits assets she checks; no comp/publish",
+      "Gate / SLA": "GATE 2: QA"
+    },
+    {
+      "#": "13",
+      "Name": "Ishita Sharma",
+      "Exact Role": "Compliance",
+      "Reports To": "Vikram Mehta",
+      "DOES ONLY (Explicit Boundary)": "Compliance gate only",
+      "Job Responsibility List": "Mandatory SEBI-safe disclaimer, no tips/guarantees, AdSense YMYL & channel-policy clearance; holds non-compliant",
+      "Status": "ACTIVE",
+      "NEVER DOES": "No scripting, editing, SEO, QA tech, publish",
+      "Gate / SLA": "GATE 3: Comp"
+    },
+    {
+      "#": "14",
+      "Name": "Nikhil Verma",
+      "Exact Role": "Publisher",
+      "Reports To": "Vikram Mehta",
+      "DOES ONLY (Explicit Boundary)": "Publisher only",
+      "Job Responsibility List": "Publishes best 3 Shorts/day (7AM/1PM/7PM IST) & approved blogs ONLY after Meera QA + Ishita compliance PASS",
+      "Status": "ACTIVE",
+      "NEVER DOES": "Never creates content or waives QA/Comp gates",
+      "Gate / SLA": "Publish Only"
+    },
+    {
+      "#": "15",
+      "Name": "Yash Thakur",
+      "Exact Role": "SEO/GEO",
+      "Reports To": "Vikram Mehta",
+      "DOES ONLY (Explicit Boundary)": "SEO/GEO only",
+      "Job Responsibility List": "Keywords, meta, schema, GEO Direct Answer, AdSense SEO on 20 blogs/courses; GSC indexing & real-evidence tracking",
+      "Status": "ACTIVE",
+      "NEVER DOES": "No dev coding, video, HR, unapproved publish",
+      "Gate / SLA": "15:00/16:00"
+    },
+    {
+      "#": "16",
+      "Name": "Riya Sharma",
+      "Exact Role": "Social",
+      "Reports To": "Vikram Mehta",
+      "DOES ONLY (Explicit Boundary)": "Social only",
+      "Job Responsibility List": "Cross-posts approved content ONLY on IG/FB @fingtajofficial, Threads @fingtaj, FinGTaj (X/Quora/Pin/TG/Reddit)",
+      "Status": "ACTIVE",
+      "NEVER DOES": "No banned/personal accounts, DM replies, strategy",
+      "Gate / SLA": "Approved Only"
+    },
+    {
+      "#": "17",
+      "Name": "Neha Singh",
+      "Exact Role": "Community",
+      "Reports To": "Vikram Mehta",
+      "DOES ONLY (Explicit Boundary)": "Community only",
+      "Job Responsibility List": "Moderates comments & replies educationally on approved handles; loops audience questions back to Priya",
+      "Status": "ACTIVE",
+      "NEVER DOES": "No video, publishing, coding, HR, banned accounts",
+      "Gate / SLA": "14:00 IST"
+    },
+    {
+      "#": "18",
+      "Name": "Kunal Bhatt",
+      "Exact Role": "Data Analyst",
+      "Reports To": "Vikram Mehta",
+      "DOES ONLY (Explicit Boundary)": "Data analysis only",
+      "Job Responsibility List": "Analyzes real GA4/GSC/YT/tracker data (never invented); owns competitor analysis & calculator demand sizing",
+      "Status": "ACTIVE",
+      "NEVER DOES": "No PA/admin, HR, writing, strategy, dev",
+      "Gate / SLA": "Data Only"
+    },
+    {
+      "#": "19",
+      "Name": "Varun Khanna",
+      "Exact Role": "Performance",
+      "Reports To": "Vikram Mehta",
+      "DOES ONLY (Explicit Boundary)": "Performance only",
+      "Job Responsibility List": "Tracks retention, 3s hold, CTR, dwell/conversion & AdSense RPM; delivers quantified optimization diagnostics",
+      "Status": "ACTIVE",
+      "NEVER DOES": "No data admin, content creation, HR, publish",
+      "Gate / SLA": "20:00 IST"
+    },
+    {
+      "#": "20",
+      "Name": "Rekha",
+      "Exact Role": "HR",
+      "Reports To": "Vikram Mehta",
+      "DOES ONLY (Explicit Boundary)": "HR hire/fire/discipline only",
+      "Job Responsibility List": "ALONE handles hiring, firing, discipline, 15 hourly SLA checkpoints & vacant seat replacement; role audits",
+      "Status": "ACTIVE",
+      "NEVER DOES": "No production mgmt, content, data, strategy",
+      "Gate / SLA": "HR Alone"
+    },
+    {
+      "#": "21",
+      "Name": "Arnav Mehta",
+      "Exact Role": "Web Developer",
+      "Reports To": "Vikram Mehta",
+      "DOES ONLY (Explicit Boundary)": "Web development only",
+      "Job Responsibility List": "Builds/maintains fingtaj.com, CWV/speed, blog/course templates (no pages), verified calculators & AdSense code",
+      "Status": "ACTIVE",
+      "NEVER DOES": "No content writing, SEO strategy, design, HR",
+      "Gate / SLA": "Dev Only"
+    }
+  ],
+  "org_terminated": [
+    {
+      "#": "EX",
+      "Name": "Sana Khan",
+      "Exact Role": "Reports / Personal (Former)",
+      "Reports To": "Removed",
+      "DOES ONLY (Explicit Boundary)": "REMOVED",
+      "Job Responsibility List": "Fired by Sir for missing hourly report; processed by Rekha (HR alone).",
+      "Status": "TERMINATED",
+      "NEVER DOES": "Zero access",
+      "Gate / SLA": "2026-12-28"
+    },
+    {
+      "#": "VAC",
+      "Name": "TBD Replacement",
+      "Exact Role": "Reports / Personal",
+      "Reports To": "Vikram Mehta",
+      "DOES ONLY (Explicit Boundary)": "VACANT SEAT",
+      "Job Responsibility List": "Vacant until Rekha hires replacement; interim stays strictly inside own roles.",
+      "Status": "VACANT",
+      "NEVER DOES": "No cross-role takeover",
+      "Gate / SLA": "Rekha Hiring"
+    }
+  ],
+  "work_items": [
+    {
+      "id": "W-01",
+      "bucket": "DONE",
+      "task": "Master Charter Rev 5 (all 21 members + DOES ONLY + responsibility lists)",
+      "owner": "Vikram Mehta / Rekha",
+      "evidence": "00_CHARTER_AND_ORG_CHART.md + org_chart_active.csv (qa_audit PASS)"
+    },
+    {
+      "id": "W-02",
+      "bucket": "DONE",
+      "task": "Permanent Complete Training Manual (8/8 sections + Mail/Drive firewall)",
+      "owner": "Vikram Mehta / Rekha",
+      "evidence": "06_COMPLETE_TRAINING_MANUAL.md + Training Registry sheet"
+    },
+    {
+      "id": "W-03",
+      "bucket": "DONE",
+      "task": "Master Tracker Workbook (9 sheets, live Excel formulas + 10 CSV mirrors)",
+      "owner": "Kunal Bhatt (data) / Vikram",
+      "evidence": "FinGTaj_Operations_Tracker.xlsx (qa_audit RESULT: PASS — ZERO ERRORS)"
+    },
+    {
+      "id": "W-04",
+      "bucket": "DONE",
+      "task": "Fresh Research Queue (12 Dec 2026 topics, zero old topics)",
+      "owner": "Priya Nair / Sameer Qureshi",
+      "evidence": "01_RESEARCH_BRIEF_2026-12-28.md + research_queue.csv"
+    },
+    {
+      "id": "W-05",
+      "bucket": "DONE",
+      "task": "Competitor Analysis (6 India platforms) & AdSense Blueprint",
+      "owner": "Kunal Bhatt / Yash Thakur",
+      "evidence": "02_COMPETITOR_AND_ADSENSE_AUDIT.md"
+    },
+    {
+      "id": "W-06",
+      "bucket": "DONE",
+      "task": "Day 1 Shorts Scripts Pack (SH-001/002/003, white-BG 3D per clause)",
+      "owner": "Arjun Malhotra / Sameer Qureshi",
+      "evidence": "04_SHORTS_PRODUCTION_SCRIPTS_BATCH1.md"
+    },
+    {
+      "id": "W-07",
+      "bucket": "DONE",
+      "task": "Wave 1 Calculators (CALC-01 EMI, CALC-03 ITR Fee, CALC-04 SIP Pause)",
+      "owner": "Arnav Mehta / Sameer Qureshi",
+      "evidence": "calculators/wave1_calculators.html (Node test: EMI 43391→45793, SIP 5045760 vs 4364180)"
+    },
+    {
+      "id": "W-08",
+      "bucket": "DONE",
+      "task": "Top 3 Blog Drafts (BL-001, BL-002 math-fixed, BL-003) with GEO & FAQ schema",
+      "owner": "Kavya / Yash / Sameer",
+      "evidence": "drafts/2026-12-29/BL-001..003.md"
+    },
+    {
+      "id": "W-09",
+      "bucket": "DONE",
+      "task": "Sana Khan terminated & removed; vacant seat logged by HR alone",
+      "owner": "Rekha (HR alone)",
+      "evidence": "org_chart_terminated.csv (EX = TERMINATED, VAC = VACANT)"
+    },
+    {
+      "id": "W-10",
+      "bucket": "CURRENT",
+      "task": "Optional archival check of primary rbi.org.in Dec 24 PDF for BL-001",
+      "owner": "Sameer Qureshi",
+      "evidence": "10-mode table already verified via Upstox Dec 27 report (B-04)"
+    },
+    {
+      "id": "W-11",
+      "bucket": "CURRENT",
+      "task": "Source replacement for vacant Reports/Personal seat",
+      "owner": "Rekha (HR alone)",
+      "evidence": "Awaiting Sir approval (B-05)"
+    },
+    {
+      "id": "W-12",
+      "bucket": "PENDING",
+      "task": "Draft remaining 17 of 20 daily blogs/courses (BL-004..015, CR-001..005)",
+      "owner": "Kavya / Yash / Sameer",
+      "evidence": "Queued in blogs_courses_day1.csv (CMS publish blocked on B-01)"
+    },
+    {
+      "id": "W-13",
+      "bucket": "PENDING",
+      "task": "Build & verify Wave 2 calculators (CALC-02, 05, 06, 07, 08)",
+      "owner": "Arnav Mehta",
+      "evidence": "Queued in calculators_and_competitors.csv"
+    },
+    {
+      "id": "W-14",
+      "bucket": "PENDING",
+      "task": "Render 3D white-BG Shorts MP4s & TAJ-logo PNG thumbnails",
+      "owner": "Kabir / Manav / Aditya / Ananya",
+      "evidence": "Blocked on B-02 (official logo) & B-03 (render/TTS stack)"
+    },
+    {
+      "id": "W-15",
+      "bucket": "PENDING",
+      "task": "Live Search Console indexing fixes, index requests & GA4 metrics",
+      "owner": "Yash Thakur / Kunal Bhatt / Varun",
+      "evidence": "Blocked on B-01 (no GSC/GA4/CMS connected — zero invented numbers)"
+    },
+    {
+      "id": "W-16",
+      "bucket": "FAILED",
+      "task": "HELD: SH-001, SH-002, SH-003 cannot publish yet (Triple Gate incomplete)",
+      "owner": "Meera (QA) / Ishita (Comp) / Nikhil",
+      "evidence": "Missing MP4, PNG thumbnail, official TAJ logo (B-02/B-03) — held honestly"
+    },
+    {
+      "id": "W-17",
+      "bucket": "FAILED",
+      "task": "CAUGHT & FIXED: BL-002 initial SIP pause-12m mental math off by ₹40,576",
+      "owner": "Sameer Qureshi / Meera Joshi",
+      "evidence": "Unit test caught ₹43,23,604 → fixed to ₹43,64,180 (gap ₹6,81,580) & re-verified"
+    },
+    {
+      "id": "W-18",
+      "bucket": "FAILED",
+      "task": "UNSUPPORTED: Unattended 24/7 hourly chat auto-mode loop (7AM–9PM IST)",
+      "owner": "Platform Limit (B-07)",
+      "evidence": "Turn-triggered chat runtime only; needs external scheduler/APIs"
+    }
+  ],
+  "research": [
+    {
+      "ID": "R-01",
+      "Fresh Topic": "RBI ₹100/Day Failed UPI & ATM Refund Penalty",
+      "Event Date": "2026-12-24",
+      "Verified Core Numbers": "₹100/day compensation beyond prescribed TAT; effective immediately",
+      "Source": "RBI Notif Dec 24 / Upstox Dec 25",
+      "3s Shock Hook": "Bank owes you ₹100 a day!",
+      "One Simple Point": "Delayed failed UPI/ATM refunds trigger ₹100/day penalty.",
+      "Sameer Fact Check": "PARTIAL (verify PDF TAT days)"
+    },
+    {
+      "ID": "R-02",
+      "Fresh Topic": "Net SIP Additions Plunge 87% in 2026",
+      "Event Date": "2026-12-11",
+      "Verified Core Numbers": "19.68L vs 1.52 Cr (-87%); eq MF ₹6,929 Cr (-79% MoM, 42-mo low); 9.99 Cr accts; ₹31,965 Cr/mo (+8.6% YoY)",
+      "Source": "ICICIdirect / AMFI Dec 11",
+      "3s Shock Hook": "SIP additions crashed 87%!",
+      "One Simple Point": "Growth slowed sharply, existing ₹31,965 Cr/mo SIPs held.",
+      "Sameer Fact Check": "PASS"
+    },
+    {
+      "ID": "R-03",
+      "Fresh Topic": "Dec 31 Belated ITR Cutoff (FY 2025–26)",
+      "Event Date": "2026-12-31",
+      "Verified Core Numbers": "Cutoff Dec 31, 2026; late fee ₹1,000 (≤₹5L) or ₹5,000 (>₹5L)",
+      "Source": "Income Tax / Angel One Dec 1",
+      "3s Shock Hook": "Miss Dec 31, pay ₹5,000!",
+      "One Simple Point": "Filing belated ITR by Dec 31 avoids losing window & fees.",
+      "Sameer Fact Check": "PASS"
+    },
+    {
+      "ID": "R-04",
+      "Fresh Topic": "RBI Hikes Repo Rate to 6.00% (+75 bps)",
+      "Event Date": "2026-12-04",
+      "Verified Core Numbers": "50 bps hike to 6.00% (5–1); Oct+Dec +75 bps; FY27 GDP 7.5%, CPI 5.3%; next MPC Feb 3–5, 2027",
+      "Source": "RBI PR #64116 Dec 4",
+      "3s Shock Hook": "Loans just got 0.75% costlier!",
+      "One Simple Point": "Two straight hikes raise floating EMIs while old FDs stay fixed.",
+      "Sameer Fact Check": "PASS"
+    },
+    {
+      "ID": "R-05",
+      "Fresh Topic": "SGB 2021–22 Series 2: ₹4,842 to ₹12,469",
+      "Event Date": "2026-11-30",
+      "Verified Core Numbers": "Premature redemption price ₹12,469 vs issue ₹4,842",
+      "Source": "RBI SGB / Upstox Nov 30",
+      "3s Shock Hook": "₹4,842 gold bond hit ₹12,469!",
+      "One Simple Point": "How 5-year SGB premature exit windows work.",
+      "Sameer Fact Check": "PASS"
+    },
+    {
+      "ID": "R-06",
+      "Fresh Topic": "NPS New Rules Dec 1, 2026",
+      "Event Date": "2026-12-01",
+      "Verified Core Numbers": "MSF naming; PoP ₹200 onboarding (₹50/qtr) + 0.20% AUM/yr; ₹0 dormant (+GST)",
+      "Source": "PFRDA Nov 2 / Upstox Dec 1",
+      "3s Shock Hook": "NPS just added a 0.20% fee!",
+      "One Simple Point": "What Dec 1 PFRDA fee & naming changes alter on statements.",
+      "Sameer Fact Check": "PASS"
+    },
+    {
+      "ID": "R-07",
+      "Fresh Topic": "Corporate NPS New-Regime Tax Math",
+      "Event Date": "2026-12-08",
+      "Verified Core Numbers": "14% basic+DA employer contribution; savings: ₹0 @₹12L, ₹16,380 @₹15L, ₹46,800 @₹25L",
+      "Source": "Upstox / Tax2win Dec 8",
+      "3s Shock Hook": "Save ₹46,800 legally on ₹25L!",
+      "One Simple Point": "Zero benefit @₹12L due to rebate; real savings start above.",
+      "Sameer Fact Check": "PASS"
+    },
+    {
+      "ID": "R-08",
+      "Fresh Topic": "Budget 2027: CII Wants 2 TDS Rates",
+      "Event Date": "2026-12-28",
+      "Verified Core Numbers": "Expected Feb 1, 2027; wishlist: 2 TDS rates, faster refunds, LTCG debt MF relief",
+      "Source": "Upstox / NDTV Profit / ET Dec 28",
+      "3s Shock Hook": "Only 2 TDS rates in 2027?",
+      "One Simple Point": "Separate pre-Budget wishlist proposals from actual tax law.",
+      "Sameer Fact Check": "PASS (label as proposal)"
+    },
+    {
+      "ID": "R-09",
+      "Fresh Topic": "SEBI Digital KYC for NRIs & OCIs",
+      "Event Date": "2026-12-03",
+      "Verified Core Numbers": "Digital overseas onboarding enabled from Dec 3, 2026; fewer duplicate submissions",
+      "Source": "SEBI / Upstox Dec 2026",
+      "3s Shock Hook": "NRIs can KYC in minutes now!",
+      "One Simple Point": "SEBI digital onboarding trims friction for overseas investors.",
+      "Sameer Fact Check": "PASS"
+    },
+    {
+      "ID": "R-10",
+      "Fresh Topic": "8th Pay Commission Pension Mandate",
+      "Event Date": "2026-12-28",
+      "Verified Core Numbers": "Lok Sabha reply confirms pension is in panel's mandate",
+      "Source": "Lok Sabha / Upstox Dec 28",
+      "3s Shock Hook": "8th Pay Panel covers pensions!",
+      "One Simple Point": "Exact mandate confirmed; no rumors on payout dates.",
+      "Sameer Fact Check": "PASS"
+    },
+    {
+      "ID": "R-11",
+      "Fresh Topic": "Year-End UPI AutoPay Mandate Audit",
+      "Event Date": "2026-12-24",
+      "Verified Core Numbers": "FY27 UPI volume surge; recurring mandates leak cash in 2027",
+      "Source": "Upstox Dec 24",
+      "3s Shock Hook": "Cancel silent UPI leaks today!",
+      "One Simple Point": "2-minute pre-January check of active UPI AutoPay mandates.",
+      "Sameer Fact Check": "PASS"
+    },
+    {
+      "ID": "R-12",
+      "Fresh Topic": "Special FDs Up to 8.50% & 4-Layer Motor",
+      "Event Date": "2026-12-24",
+      "Verified Core Numbers": "13 banks offering 333–1,100 day special FDs up to 8.50%; IRDAI 4-layer motor policy",
+      "Source": "Upstox Dec 2026",
+      "3s Shock Hook": "Special FDs hit 8.50% again!",
+      "One Simple Point": "Check lock-in, DICGC cap & premature penalties first.",
+      "Sameer Fact Check": "PARTIAL (verify bank list)"
+    }
+  ],
+  "shorts": [
+    {
+      "Short ID": "SH-001",
+      "Slot (IST)": "2026-12-29 07:00 IST",
+      "Topic": "RBI ₹100/Day Failed UPI & ATM Refund Penalty",
+      "Len (s)": "38",
+      "Script + Facts (Arjun/Sameer)": "PASS (flag: PDF TAT days)",
+      "3D Video/Edit (Kabir/Aditya/Manav)": "BLOCKED (B-02/B-03)",
+      "Gate 1: Thumbnail (Ananya)": "SPEC READY / RENDER BLOCKED",
+      "Gate 2: QA Checker (Meera Joshi)": "PRE-PROD PASS / FINAL PENDING",
+      "Gate 3: Compliance (Ishita Sharma)": "PRE-PROD PASS",
+      "Publish Gate (Auto Formula)": "=IF(AND(G5=\"FINAL PASS\",H5=\"FINAL PASS\",I5=\"FINAL PASS\"),\"READY TO PUBLISH\",\"HOLD — GATE INCOMPLETE\")",
+      "Blocker / Action": "Need official TAJ logo (B-02), render stack (B-03), RBI PDF check (B-04)"
+    },
+    {
+      "Short ID": "SH-002",
+      "Slot (IST)": "2026-12-29 13:00 IST",
+      "Topic": "Net SIP Additions Plunge 87% in 2026 (AMFI)",
+      "Len (s)": "42",
+      "Script + Facts (Arjun/Sameer)": "PASS",
+      "3D Video/Edit (Kabir/Aditya/Manav)": "BLOCKED (B-02/B-03)",
+      "Gate 1: Thumbnail (Ananya)": "SPEC READY / RENDER BLOCKED",
+      "Gate 2: QA Checker (Meera Joshi)": "PRE-PROD PASS / FINAL PENDING",
+      "Gate 3: Compliance (Ishita Sharma)": "PRE-PROD PASS",
+      "Publish Gate (Auto Formula)": "=IF(AND(G6=\"FINAL PASS\",H6=\"FINAL PASS\",I6=\"FINAL PASS\"),\"READY TO PUBLISH\",\"HOLD — GATE INCOMPLETE\")",
+      "Blocker / Action": "Need official TAJ logo (B-02), render stack (B-03); market-risk line"
+    },
+    {
+      "Short ID": "SH-003",
+      "Slot (IST)": "2026-12-29 19:00 IST",
+      "Topic": "Dec 31 Belated ITR Cutoff (FY 2025–26)",
+      "Len (s)": "35",
+      "Script + Facts (Arjun/Sameer)": "PASS",
+      "3D Video/Edit (Kabir/Aditya/Manav)": "BLOCKED (B-02/B-03)",
+      "Gate 1: Thumbnail (Ananya)": "SPEC READY / RENDER BLOCKED",
+      "Gate 2: QA Checker (Meera Joshi)": "PRE-PROD PASS / FINAL PENDING",
+      "Gate 3: Compliance (Ishita Sharma)": "PRE-PROD PASS",
+      "Publish Gate (Auto Formula)": "=IF(AND(G7=\"FINAL PASS\",H7=\"FINAL PASS\",I7=\"FINAL PASS\"),\"READY TO PUBLISH\",\"HOLD — GATE INCOMPLETE\")",
+      "Blocker / Action": "Need official TAJ logo (B-02), render stack (B-03); before Dec 31"
+    }
+  ],
+  "blogs": [
+    {
+      "Post ID": "BL-001",
+      "Date": "2026-12-29",
+      "Type": "Blog",
+      "Title (<=60 chars)": "RBI ₹100/Day Failed UPI & ATM Refund Rule (Dec 2026)",
+      "Primary Keyword / GEO Intent": "RBI 100 per day failed UPI refund",
+      "Primary Citation": "RBI Dir / Upstox Dec 27",
+      "Linked Calculator": "UPI/ATM Delay Calc",
+      "Meera QA / Ishita Comp": "DRAFT READY (QA/Comp)",
+      "CMS / GSC Indexing Status": "BLOCKED (B-01 CMS/GSC)"
+    },
+    {
+      "Post ID": "BL-002",
+      "Date": "2026-12-29",
+      "Type": "Blog",
+      "Title (<=60 chars)": "Why Net SIP Additions Fell 87% in 2026: AMFI Data",
+      "Primary Keyword / GEO Intent": "net SIP additions fall 87 2026 AMFI",
+      "Primary Citation": "AMFI / ICICIdirect",
+      "Linked Calculator": "SIP Pause Cost Calc",
+      "Meera QA / Ishita Comp": "DRAFT READY (Math Fixed)",
+      "CMS / GSC Indexing Status": "BLOCKED (B-01 CMS/GSC)"
+    },
+    {
+      "Post ID": "BL-003",
+      "Date": "2026-12-29",
+      "Type": "Blog",
+      "Title (<=60 chars)": "Dec 31 Belated ITR Deadline FY 2025–26: Late Fee Guide",
+      "Primary Keyword / GEO Intent": "belated ITR last date Dec 31 2026",
+      "Primary Citation": "Income Tax Dept",
+      "Linked Calculator": "Belated ITR Fee Calc",
+      "Meera QA / Ishita Comp": "DRAFT READY (QA/Comp)",
+      "CMS / GSC Indexing Status": "BLOCKED (B-01 CMS/GSC)"
+    },
+    {
+      "Post ID": "BL-004",
+      "Date": "2026-12-29",
+      "Type": "Blog",
+      "Title (<=60 chars)": "RBI Repo Rate 6.00% (Dec 2026): Home Loan EMI Impact",
+      "Primary Keyword / GEO Intent": "RBI repo rate 6 percent EMI impact",
+      "Primary Citation": "RBI PR #64116",
+      "Linked Calculator": "6.00% Repo EMI Calc",
+      "Meera QA / Ishita Comp": "PENDING DRAFT",
+      "CMS / GSC Indexing Status": "BLOCKED (B-01 CMS/GSC)"
+    },
+    {
+      "Post ID": "BL-005",
+      "Date": "2026-12-29",
+      "Type": "Blog",
+      "Title (<=60 chars)": "Fixed Deposits After Two RBI Hikes: Lock-In Strategy",
+      "Primary Keyword / GEO Intent": "FD rates after RBI Dec 2026 hike",
+      "Primary Citation": "RBI MPC / Banks",
+      "Linked Calculator": "Special FD Real Return",
+      "Meera QA / Ishita Comp": "PENDING DRAFT",
+      "CMS / GSC Indexing Status": "BLOCKED (B-01 CMS/GSC)"
+    },
+    {
+      "Post ID": "BL-006",
+      "Date": "2026-12-29",
+      "Type": "Blog",
+      "Title (<=60 chars)": "Special FDs Up to 8.50% (333–1,100 Days): Tax & Risk",
+      "Primary Keyword / GEO Intent": "special FD 8.50 percent tax risk",
+      "Primary Citation": "Upstox / DICGC",
+      "Linked Calculator": "Special FD Real Return",
+      "Meera QA / Ishita Comp": "PENDING DRAFT",
+      "CMS / GSC Indexing Status": "BLOCKED (B-01 CMS/GSC)"
+    },
+    {
+      "Post ID": "BL-007",
+      "Date": "2026-12-29",
+      "Type": "Blog",
+      "Title (<=60 chars)": "NPS New Rules Dec 1, 2026: ₹200 Fee & 0.20% AUM Math",
+      "Primary Keyword / GEO Intent": "NPS Dec 2026 new charges 0.20",
+      "Primary Citation": "PFRDA Nov 2, 2026",
+      "Linked Calculator": "NPS PoP Fee Calc",
+      "Meera QA / Ishita Comp": "PENDING DRAFT",
+      "CMS / GSC Indexing Status": "BLOCKED (B-01 CMS/GSC)"
+    },
+    {
+      "Post ID": "BL-008",
+      "Date": "2026-12-29",
+      "Type": "Blog",
+      "Title (<=60 chars)": "Personal vs Corporate NPS: Save ₹46,800 on ₹25L Salary",
+      "Primary Keyword / GEO Intent": "corporate NPS tax saving new regime",
+      "Primary Citation": "Income Tax TY 26-27",
+      "Linked Calculator": "Tax + Corp NPS Calc",
+      "Meera QA / Ishita Comp": "PENDING DRAFT",
+      "CMS / GSC Indexing Status": "BLOCKED (B-01 CMS/GSC)"
+    },
+    {
+      "Post ID": "BL-009",
+      "Date": "2026-12-29",
+      "Type": "Blog",
+      "Title (<=60 chars)": "SGB 2021–22 Series 2: ₹4,842 to ₹12,469 Exit Guide",
+      "Primary Keyword / GEO Intent": "SGB premature redemption Dec 2026",
+      "Primary Citation": "RBI SGB Calendar",
+      "Linked Calculator": "SGB Gain Calc",
+      "Meera QA / Ishita Comp": "PENDING DRAFT",
+      "CMS / GSC Indexing Status": "BLOCKED (B-01 CMS/GSC)"
+    },
+    {
+      "Post ID": "BL-010",
+      "Date": "2026-12-29",
+      "Type": "Blog",
+      "Title (<=60 chars)": "Budget 2027 Preview: 2 TDS Rates Proposal Explained",
+      "Primary Keyword / GEO Intent": "Union Budget 2027 TDS proposals",
+      "Primary Citation": "CII / Pre-Budget Dec 28",
+      "Linked Calculator": "Tax Regime Comparator",
+      "Meera QA / Ishita Comp": "PENDING DRAFT",
+      "CMS / GSC Indexing Status": "BLOCKED (B-01 CMS/GSC)"
+    },
+    {
+      "Post ID": "BL-011",
+      "Date": "2026-12-29",
+      "Type": "Blog",
+      "Title (<=60 chars)": "Budget 2027 Salaried Wishlist vs Actual Law (Fact Check)",
+      "Primary Keyword / GEO Intent": "Budget 2027 income tax expectations",
+      "Primary Citation": "MoF / TaxGuru",
+      "Linked Calculator": "Tax Regime Comparator",
+      "Meera QA / Ishita Comp": "PENDING DRAFT",
+      "CMS / GSC Indexing Status": "BLOCKED (B-01 CMS/GSC)"
+    },
+    {
+      "Post ID": "BL-012",
+      "Date": "2026-12-29",
+      "Type": "Blog",
+      "Title (<=60 chars)": "SEBI Digital KYC for NRIs & OCIs (Effective Dec 3, 2026)",
+      "Primary Keyword / GEO Intent": "SEBI NRI digital KYC Dec 2026",
+      "Primary Citation": "SEBI Dec 2026",
+      "Linked Calculator": "NRI Checklist (inline)",
+      "Meera QA / Ishita Comp": "PENDING DRAFT",
+      "CMS / GSC Indexing Status": "BLOCKED (B-01 CMS/GSC)"
+    },
+    {
+      "Post ID": "BL-013",
+      "Date": "2026-12-29",
+      "Type": "Blog",
+      "Title (<=60 chars)": "8th Pay Commission: Pension Mandate After Lok Sabha Reply",
+      "Primary Keyword / GEO Intent": "8th Pay Commission pension update",
+      "Primary Citation": "Lok Sabha Dec 28",
+      "Linked Calculator": "Retirement Estimator",
+      "Meera QA / Ishita Comp": "PENDING DRAFT",
+      "CMS / GSC Indexing Status": "BLOCKED (B-01 CMS/GSC)"
+    },
+    {
+      "Post ID": "BL-014",
+      "Date": "2026-12-29",
+      "Type": "Blog",
+      "Title (<=60 chars)": "Year-End UPI AutoPay Audit: Stop Silent Leaks in 2027",
+      "Primary Keyword / GEO Intent": "how to cancel UPI AutoPay mandates",
+      "Primary Citation": "NPCI / RBI FY27",
+      "Linked Calculator": "Cashflow Leak Calc",
+      "Meera QA / Ishita Comp": "PENDING DRAFT",
+      "CMS / GSC Indexing Status": "BLOCKED (B-01 CMS/GSC)"
+    },
+    {
+      "Post ID": "BL-015",
+      "Date": "2026-12-29",
+      "Type": "Blog",
+      "Title (<=60 chars)": "Debt MF vs FD in 2027: LTCG Wishlist & Liquidity Math",
+      "Primary Keyword / GEO Intent": "debt mutual fund vs FD after RBI hike",
+      "Primary Citation": "RBI / Budget 2027",
+      "Linked Calculator": "FD vs Debt Post-Tax",
+      "Meera QA / Ishita Comp": "PENDING DRAFT",
+      "CMS / GSC Indexing Status": "BLOCKED (B-01 CMS/GSC)"
+    },
+    {
+      "Post ID": "CR-001",
+      "Date": "2026-12-29",
+      "Type": "Course",
+      "Title (<=60 chars)": "Module 1.1: How RBI Repo Rate Moves Your EMI & Bonds",
+      "Primary Keyword / GEO Intent": "how repo rate affects home loan EMI",
+      "Primary Citation": "RBI MPC Framework",
+      "Linked Calculator": "6.00% Repo EMI Calc",
+      "Meera QA / Ishita Comp": "PENDING DRAFT",
+      "CMS / GSC Indexing Status": "BLOCKED (B-01 CMS/GSC)"
+    },
+    {
+      "Post ID": "CR-002",
+      "Date": "2026-12-29",
+      "Type": "Course",
+      "Title (<=60 chars)": "Module 1.2: Reading AMFI Data Like a Market Analyst",
+      "Primary Keyword / GEO Intent": "how to read AMFI monthly SIP data",
+      "Primary Citation": "AMFI India",
+      "Linked Calculator": "SIP Pause Cost Calc",
+      "Meera QA / Ishita Comp": "PENDING DRAFT",
+      "CMS / GSC Indexing Status": "BLOCKED (B-01 CMS/GSC)"
+    },
+    {
+      "Post ID": "CR-003",
+      "Date": "2026-12-29",
+      "Type": "Course",
+      "Title (<=60 chars)": "Module 1.3: Failed Digital Payment Rights Under RBI 2026",
+      "Primary Keyword / GEO Intent": "RBI customer protection digital pay",
+      "Primary Citation": "RBI Dir Dec 24, 2026",
+      "Linked Calculator": "UPI/ATM Delay Calc",
+      "Meera QA / Ishita Comp": "PENDING DRAFT",
+      "CMS / GSC Indexing Status": "BLOCKED (B-01 CMS/GSC)"
+    },
+    {
+      "Post ID": "CR-004",
+      "Date": "2026-12-29",
+      "Type": "Course",
+      "Title (<=60 chars)": "Module 1.4: Belated vs Revised vs Updated ITR Explained",
+      "Primary Keyword / GEO Intent": "belated vs updated ITR difference",
+      "Primary Citation": "Income Tax Portal",
+      "Linked Calculator": "Belated ITR Fee Calc",
+      "Meera QA / Ishita Comp": "PENDING DRAFT",
+      "CMS / GSC Indexing Status": "BLOCKED (B-01 CMS/GSC)"
+    },
+    {
+      "Post ID": "CR-005",
+      "Date": "2026-12-29",
+      "Type": "Course",
+      "Title (<=60 chars)": "Module 1.5: NPS MSF Naming & Risk Labels Decoded (2026)",
+      "Primary Keyword / GEO Intent": "NPS multiple scheme framework",
+      "Primary Citation": "PFRDA Nov 2, 2026",
+      "Linked Calculator": "NPS PoP Fee Calc",
+      "Meera QA / Ishita Comp": "PENDING DRAFT",
+      "CMS / GSC Indexing Status": "BLOCKED (B-01 CMS/GSC)"
+    }
+  ],
+  "calculators": [
+    {
+      "Item ID": "CALC-01",
+      "Wave / Category": "Wave 1",
+      "Calculator / Competitor": "RBI 6.00% Repo Hike Home Loan EMI Shock Calc",
+      "Linked Cluster / Strength": "RBI MPC Dec 2026 / CR-001",
+      "RPM / Strategic Gap": "High bank/loan CPC",
+      "Status": "BUILT — MATH VERIFIED"
+    },
+    {
+      "Item ID": "CALC-02",
+      "Wave / Category": "Wave 1",
+      "Calculator / Competitor": "New vs Old Tax + Corporate NPS (14%) Calc",
+      "Linked Cluster / Strength": "TY 2026–27 / BL-008 / Budget 2027",
+      "RPM / Strategic Gap": "Peak Dec–Mar tax RPM",
+      "Status": "PLANNED (Need Repo)"
+    },
+    {
+      "Item ID": "CALC-03",
+      "Wave / Category": "Wave 1",
+      "Calculator / Competitor": "Belated ITR Late Fee Estimator (FY 2025–26)",
+      "Linked Cluster / Strength": "Dec 31 cutoff / BL-003 / SH-003",
+      "RPM / Strategic Gap": "Immediate 72-hr spike",
+      "Status": "BUILT — JS VERIFIED"
+    },
+    {
+      "Item ID": "CALC-04",
+      "Wave / Category": "Wave 1",
+      "Calculator / Competitor": "SIP Pause vs Continue Cost Calculator",
+      "Linked Cluster / Strength": "AMFI -87% news / BL-002 / SH-002",
+      "RPM / Strategic Gap": "Direct Short #2 funnel",
+      "Status": "BUILT — MATH VERIFIED"
+    },
+    {
+      "Item ID": "CALC-05",
+      "Wave / Category": "Wave 2",
+      "Calculator / Competitor": "Failed UPI/ATM ₹100/Day Compensation Calc",
+      "Linked Cluster / Strength": "RBI Dec 24 / BL-001 / SH-001",
+      "RPM / Strategic Gap": "High shareability",
+      "Status": "PLANNED (Verify PDF)"
+    },
+    {
+      "Item ID": "CALC-06",
+      "Wave / Category": "Wave 2",
+      "Calculator / Competitor": "SGB Premature Redemption Gain Calculator",
+      "Linked Cluster / Strength": "SGB 2021–22 Series 2 / BL-009",
+      "RPM / Strategic Gap": "HNI gold investor RPM",
+      "Status": "PLANNED (Need Repo)"
+    },
+    {
+      "Item ID": "CALC-07",
+      "Wave / Category": "Wave 2",
+      "Calculator / Competitor": "NPS Dec 2026 PoP Fee Impact Calc (₹200+0.20%)",
+      "Linked Cluster / Strength": "PFRDA Dec 1 / BL-007 / CR-005",
+      "RPM / Strategic Gap": "Long-tail retirement",
+      "Status": "PLANNED (Need Repo)"
+    },
+    {
+      "Item ID": "CALC-08",
+      "Wave / Category": "Wave 2",
+      "Calculator / Competitor": "Special FD (8.50%) Post-Tax Real Return Calc",
+      "Linked Cluster / Strength": "RBI hikes / BL-006",
+      "RPM / Strategic Gap": "Evergreen banking RPM",
+      "Status": "PLANNED (Need Repo)"
+    }
+  ],
+  "competitors": [
+    {
+      "Item ID": "COMP-01",
+      "Wave / Category": "Competitor",
+      "Calculator / Competitor": "Zerodha Varsity",
+      "Linked Cluster / Strength": "Gold-standard long-text equity/F&O modules",
+      "RPM / Strategic Gap": "No Shorts funnel; minimal calculators",
+      "Status": "BENCHMARKED"
+    },
+    {
+      "Item ID": "COMP-02",
+      "Wave / Category": "Competitor",
+      "Calculator / Competitor": "ClearTax",
+      "Linked Cluster / Strength": "Strong ITR/GST SEO + tax calculators",
+      "RPM / Strategic Gap": "Heavy SaaS focus; weak NISM/RBI Shorts",
+      "Status": "BENCHMARKED"
+    },
+    {
+      "Item ID": "COMP-03",
+      "Wave / Category": "Competitor",
+      "Calculator / Competitor": "Finology",
+      "Linked Cluster / Strength": "Courses + Ticker tools",
+      "RPM / Strategic Gap": "Paywalls deeper courses; TAJ free+AdSense",
+      "Status": "BENCHMARKED"
+    },
+    {
+      "Item ID": "COMP-04",
+      "Wave / Category": "Competitor",
+      "Calculator / Competitor": "Value Research",
+      "Linked Cluster / Strength": "Deep MF ratings & trust",
+      "RPM / Strategic Gap": "Complex UI for beginners; no 3D Shorts",
+      "Status": "BENCHMARKED"
+    },
+    {
+      "Item ID": "COMP-05",
+      "Wave / Category": "Competitor",
+      "Calculator / Competitor": "Upstox / Angel One News",
+      "Linked Cluster / Strength": "Same-day breaking finance SEO",
+      "RPM / Strategic Gap": "Broker promo clutter; TAJ neutral trust",
+      "Status": "BENCHMARKED"
+    },
+    {
+      "Item ID": "COMP-06",
+      "Wave / Category": "Competitor",
+      "Calculator / Competitor": "FinanceWala.in",
+      "Linked Cluster / Strength": "Hinglish SIP/CIBIL calculators",
+      "RPM / Strategic Gap": "Lower regulatory E-E-A-T authority",
+      "Status": "BENCHMARKED"
+    }
+  ],
+  "channels": [
+    {
+      "Platform / System": "YouTube",
+      "Official Handle / Asset": "TAJ (@theaashutoshjha)",
+      "Owner": "Nikhil Verma",
+      "Policy Status": "ALLOWED",
+      "Rule / Guardrail": "Only Shorts 30–60s, best 3/day 7AM/1PM/7PM IST"
+    },
+    {
+      "Platform / System": "Website",
+      "Official Handle / Asset": "fingtaj.com",
+      "Owner": "Arnav / Yash",
+      "Policy Status": "ALLOWED",
+      "Rule / Guardrail": "AdSense approval, 20 blogs/courses daily, NEVER static pages"
+    },
+    {
+      "Platform / System": "Instagram",
+      "Official Handle / Asset": "@fingtajofficial",
+      "Owner": "Riya Sharma",
+      "Policy Status": "ALLOWED",
+      "Rule / Guardrail": "Official brand Reels/carousels only"
+    },
+    {
+      "Platform / System": "Facebook",
+      "Official Handle / Asset": "@fingtajofficial",
+      "Owner": "Riya Sharma",
+      "Policy Status": "ALLOWED",
+      "Rule / Guardrail": "Official brand Reels/posts only"
+    },
+    {
+      "Platform / System": "Threads",
+      "Official Handle / Asset": "@fingtaj",
+      "Owner": "Riya Sharma",
+      "Policy Status": "ALLOWED",
+      "Rule / Guardrail": "Official text hooks + verified citations"
+    },
+    {
+      "Platform / System": "X (Twitter)",
+      "Official Handle / Asset": "FinGTaj",
+      "Owner": "Riya Sharma",
+      "Policy Status": "ALLOWED",
+      "Rule / Guardrail": "Official fact cards + calculator links"
+    },
+    {
+      "Platform / System": "Quora",
+      "Official Handle / Asset": "FinGTaj",
+      "Owner": "Neha / Riya",
+      "Policy Status": "ALLOWED",
+      "Rule / Guardrail": "Educational answers citing primary circulars"
+    },
+    {
+      "Platform / System": "Pinterest",
+      "Official Handle / Asset": "FinGTaj",
+      "Owner": "Riya Sharma",
+      "Policy Status": "ALLOWED",
+      "Rule / Guardrail": "Yellow/navy vertical infographic Pins"
+    },
+    {
+      "Platform / System": "Telegram",
+      "Official Handle / Asset": "FinGTaj",
+      "Owner": "Neha / Riya",
+      "Policy Status": "ALLOWED",
+      "Rule / Guardrail": "Official alerts + Short/blog links"
+    },
+    {
+      "Platform / System": "Reddit",
+      "Official Handle / Asset": "FinGTaj",
+      "Owner": "Neha Singh",
+      "Policy Status": "ALLOWED",
+      "Rule / Guardrail": "Non-spammy educational discussions"
+    },
+    {
+      "Platform / System": "Personal / Other Accounts",
+      "Official Handle / Asset": "Any non-official handle",
+      "Owner": "All Staff",
+      "Policy Status": "FORBIDDEN",
+      "Rule / Guardrail": "NEVER touch or cross-post"
+    },
+    {
+      "Platform / System": "LinkedIn",
+      "Official Handle / Asset": "Any account",
+      "Owner": "All Staff",
+      "Policy Status": "FORBIDDEN",
+      "Rule / Guardrail": "Strictly excluded by Owner"
+    },
+    {
+      "Platform / System": "Medium",
+      "Official Handle / Asset": "Any account",
+      "Owner": "All Staff",
+      "Policy Status": "FORBIDDEN",
+      "Rule / Guardrail": "Strictly excluded by Owner"
+    },
+    {
+      "Platform / System": "WhatsApp",
+      "Official Handle / Asset": "Any account / broadcast",
+      "Owner": "All Staff",
+      "Policy Status": "FORBIDDEN",
+      "Rule / Guardrail": "Strictly excluded by Owner"
+    },
+    {
+      "Platform / System": "Email (All Mailboxes)",
+      "Official Handle / Asset": "Ignore all mail",
+      "Owner": "All Staff",
+      "Policy Status": "FORBIDDEN",
+      "Rule / Guardrail": "NEVER access, even if Ashutosh (Sir) says to"
+    },
+    {
+      "Platform / System": "Google Drive / Drive",
+      "Official Handle / Asset": "All files & folders",
+      "Owner": "All Staff",
+      "Policy Status": "FORBIDDEN",
+      "Rule / Guardrail": "NEVER access, even if Ashutosh (Sir) says to"
+    }
+  ],
+  "blockers": [
+    {
+      "ID / Slot": "B-01",
+      "Severity / Type": "HIGH",
+      "Affected Role(s)": "Nikhil, Riya, Neha, Yash, Kunal, Arnav",
+      "Description / Checkpoint": "No external YouTube, CMS, GA4, Search Console or social APIs connected",
+      "Required Action / Owner": "Sir to attach allowed non-mail, non-Drive connectors ONLY",
+      "Status": "OPEN — BLOCKED"
+    },
+    {
+      "ID / Slot": "B-02",
+      "Severity / Type": "HIGH",
+      "Affected Role(s)": "Ananya, Aditya, Kabir, Meera",
+      "Description / Checkpoint": "Exact official yellow/navy TAJ logo PNG/SVG missing locally (no substitutes)",
+      "Required Action / Owner": "Sir to upload transparent master directly (NOT via mail/Drive)",
+      "Status": "OPEN — BLOCKED"
+    },
+    {
+      "ID / Slot": "B-03",
+      "Severity / Type": "MEDIUM",
+      "Affected Role(s)": "Kabir, Manav, Aditya, Ananya",
+      "Description / Checkpoint": "No 3D white-BG MP4 render / TTS engine configured",
+      "Required Action / Owner": "Sir to choose stack: local Blender/FFmpeg, API key, or external render",
+      "Status": "OPEN — BLOCKED"
+    },
+    {
+      "ID / Slot": "B-04",
+      "Severity / Type": "LOW",
+      "Affected Role(s)": "Sameer Qureshi (Fact Checker)",
+      "Description / Checkpoint": "RBI Dec 24, 2026 10-mode TAT table verified via Upstox Dec 27 (1d UPI P2P/5d ATM); primary PDF optional",
+      "Required Action / Owner": "Optional archival check against rbi.org.in PDF when accessible",
+      "Status": "PARTIAL — QUOTED TABLE VERIFIED"
+    },
+    {
+      "ID / Slot": "B-05",
+      "Severity / Type": "LOW",
+      "Affected Role(s)": "Rekha (HR Alone)",
+      "Description / Checkpoint": "Reports/Personal seat vacant after Sana Khan firing",
+      "Required Action / Owner": "Rekha hiring replacement; Sir approves final hire",
+      "Status": "AWAITING SIR"
+    },
+    {
+      "ID / Slot": "B-06",
+      "Severity / Type": "LOW",
+      "Affected Role(s)": "Team Runtime (Honest Note)",
+      "Description / Checkpoint": "21 roles recorded in charter/tracker files, NOT 21 live separate subagent threads",
+      "Required Action / Owner": "Execute each role strictly from its training card; disclose honestly",
+      "Status": "NOTED — HONEST"
+    },
+    {
+      "ID / Slot": "B-07",
+      "Severity / Type": "HIGH",
+      "Affected Role(s)": "Auto Mode / Scheduler",
+      "Description / Checkpoint": "True unattended 24/7 hourly loop (7AM–9PM IST) NOT active inside chat runtime",
+      "Required Action / Owner": "Requires external scheduler/API runner for unattended pings & uploads",
+      "Status": "OPEN — PLATFORM LIMIT"
+    }
+  ],
+  "hourly_sla": [
+    {
+      "ID / Slot": "SLA 07:00",
+      "Severity / Type": "Hourly IST",
+      "Affected Role(s)": "Nikhil / Priya",
+      "Description / Checkpoint": "Slot 1 Short check + fresh research kickoff",
+      "Required Action / Owner": "Rekha (HR) logs SLA checkpoint",
+      "Status": "SCHEDULED (B-01/B-02/B-03)"
+    },
+    {
+      "ID / Slot": "SLA 08:00",
+      "Severity / Type": "Hourly IST",
+      "Affected Role(s)": "Sameer / Kavya",
+      "Description / Checkpoint": "Fact-check start + daily topic lock verification",
+      "Required Action / Owner": "Rekha (HR) logs SLA checkpoint",
+      "Status": "SCHEDULED"
+    },
+    {
+      "ID / Slot": "SLA 09:00",
+      "Severity / Type": "Hourly IST",
+      "Affected Role(s)": "Arjun / Ishita",
+      "Description / Checkpoint": "3 Shorts scripts lock + compliance pre-check",
+      "Required Action / Owner": "Rekha (HR) logs SLA checkpoint",
+      "Status": "SCHEDULED"
+    },
+    {
+      "ID / Slot": "SLA 10:00",
+      "Severity / Type": "Hourly IST",
+      "Affected Role(s)": "Kabir / Manav",
+      "Description / Checkpoint": "3D white-BG visual & motion asset progress",
+      "Required Action / Owner": "Rekha (HR) logs SLA checkpoint",
+      "Status": "BLOCKED (B-02/B-03)"
+    },
+    {
+      "ID / Slot": "SLA 11:00",
+      "Severity / Type": "Hourly IST",
+      "Affected Role(s)": "Aditya / Ananya",
+      "Description / Checkpoint": "Video edit A/V sync + Thumbnail build progress",
+      "Required Action / Owner": "Rekha (HR) logs SLA checkpoint",
+      "Status": "BLOCKED (B-02/B-03)"
+    },
+    {
+      "ID / Slot": "SLA 12:00",
+      "Severity / Type": "Hourly IST",
+      "Affected Role(s)": "Meera / Ishita",
+      "Description / Checkpoint": "Midday QA + Compliance check (Slot 2 readiness)",
+      "Required Action / Owner": "Rekha (HR) logs SLA checkpoint",
+      "Status": "SCHEDULED (HOLD)"
+    },
+    {
+      "ID / Slot": "SLA 13:00",
+      "Severity / Type": "Hourly IST",
+      "Affected Role(s)": "Nikhil / Riya",
+      "Description / Checkpoint": "Slot 2 Short check + approved social drop",
+      "Required Action / Owner": "Rekha (HR) logs SLA checkpoint",
+      "Status": "SCHEDULED (B-01/B-02/B-03)"
+    },
+    {
+      "ID / Slot": "SLA 14:00",
+      "Severity / Type": "Hourly IST",
+      "Affected Role(s)": "Neha / Kavya",
+      "Description / Checkpoint": "Community replies + 20 blogs/courses drafting pulse",
+      "Required Action / Owner": "Rekha (HR) logs SLA checkpoint",
+      "Status": "SCHEDULED (B-01)"
+    },
+    {
+      "ID / Slot": "SLA 15:00",
+      "Severity / Type": "Hourly IST",
+      "Affected Role(s)": "Yash / Arnav",
+      "Description / Checkpoint": "SEO/GEO check + Calculator build/formula verify pulse",
+      "Required Action / Owner": "Rekha (HR) logs SLA checkpoint",
+      "Status": "SCHEDULED (B-01)"
+    },
+    {
+      "ID / Slot": "SLA 16:00",
+      "Severity / Type": "Hourly IST",
+      "Affected Role(s)": "Yash / Kunal",
+      "Description / Checkpoint": "Search Console indexing & Analytics real-data pulse",
+      "Required Action / Owner": "Rekha (HR) logs SLA checkpoint",
+      "Status": "BLOCKED (B-01 GSC/GA4)"
+    },
+    {
+      "ID / Slot": "SLA 17:00",
+      "Severity / Type": "Hourly IST",
+      "Affected Role(s)": "Ananya / Meera / Ishita",
+      "Description / Checkpoint": "Mandatory Triple Gate audit (tomorrow's 3 Shorts)",
+      "Required Action / Owner": "Rekha (HR) logs SLA checkpoint",
+      "Status": "SCHEDULED (HOLD)"
+    },
+    {
+      "ID / Slot": "SLA 18:00",
+      "Severity / Type": "Hourly IST",
+      "Affected Role(s)": "Vikram / Nikhil / Riya",
+      "Description / Checkpoint": "Pre-publish Slot 3 check + social queue check",
+      "Required Action / Owner": "Rekha (HR) logs SLA checkpoint",
+      "Status": "SCHEDULED (HOLD)"
+    },
+    {
+      "ID / Slot": "SLA 19:00",
+      "Severity / Type": "Hourly IST",
+      "Affected Role(s)": "Nikhil / Riya",
+      "Description / Checkpoint": "Slot 3 Short check + evening social drop",
+      "Required Action / Owner": "Rekha (HR) logs SLA checkpoint",
+      "Status": "SCHEDULED (B-01/B-02/B-03)"
+    },
+    {
+      "ID / Slot": "SLA 20:00",
+      "Severity / Type": "Hourly IST",
+      "Affected Role(s)": "Varun / Kunal",
+      "Description / Checkpoint": "Performance metrics + competitor delta analysis",
+      "Required Action / Owner": "Rekha (HR) logs SLA checkpoint",
+      "Status": "SCHEDULED (B-01 GA4)"
+    },
+    {
+      "ID / Slot": "SLA 21:00",
+      "Severity / Type": "Hourly IST",
+      "Affected Role(s)": "Kunal / Rekha / Vikram -> Rohan -> Sir",
+      "Description / Checkpoint": "EOD data rollup + SLA summary + blocker-only brief",
+      "Required Action / Owner": "Rekha (HR) closes day; Vikram signs off",
+      "Status": "SCHEDULED"
+    }
+  ],
+  "training_sections": [
+    {
+      "Section": "SEC-01",
+      "Training Pillar": "Characters & Roles (Jo Jiska Kaam Wahi)",
+      "Core Rule Recorded": "21 active single-role cards; Sana Khan fired/removed; Rekha HR alone hires/fires/disciplines",
+      "Primary Evidence File": "00_CHARTER_AND_ORG_CHART.md + Org Chart",
+      "Record Status": "RECORDED — VERIFIED",
+      "Live Execution Caveat": "Persona cards on disk (see B-06)"
+    },
+    {
+      "Section": "SEC-02",
+      "Training Pillar": "Mission & Channels",
+      "Core Rule Recorded": "YT @theaashutoshjha, fingtaj.com, IG/FB @fingtajofficial, Threads @fingtaj, FinGTaj; NO personal/LinkedIn/Medium/WA",
+      "Primary Evidence File": "00_CHARTER_AND_ORG_CHART.md + Channels & Policy",
+      "Record Status": "RECORDED — VERIFIED",
+      "Live Execution Caveat": "Live APIs blocked (B-01)"
+    },
+    {
+      "Section": "SEC-03",
+      "Training Pillar": "Video Rules (Shorts Only)",
+      "Core Rule Recorded": "30–60s, 3s shock hook, 1 point, NO human/avatar/face, white BG 3D per clause, exact A/V sync, best 3/day 7AM/1PM/7PM IST",
+      "Primary Evidence File": "04_SHORTS_PRODUCTION_SCRIPTS_BATCH1.md + Shorts Pipeline",
+      "Record Status": "RECORDED — VERIFIED",
+      "Live Execution Caveat": "Render stack missing (B-03)"
+    },
+    {
+      "Section": "SEC-04",
+      "Training Pillar": "Thumbnail & Exact Logo",
+      "Core Rule Recorded": "Ananya makes thumbnails; exact yellow/navy TAJ logo, NEVER substitute/altered/redrawn; Meera checks, Ishita clears",
+      "Primary Evidence File": "06_COMPLETE_TRAINING_MANUAL.md Sec 4 + Shorts Pipeline",
+      "Record Status": "RECORDED — VERIFIED",
+      "Live Execution Caveat": "Logo PNG/SVG missing (B-02)"
+    },
+    {
+      "Section": "SEC-05",
+      "Training Pillar": "Website / AdSense / SEO / GSC",
+      "Core Rule Recorded": "AdSense approval, 20 blogs/courses daily (NEVER pages), calculators verified, GA/GSC monitor/fix/index/evidence only",
+      "Primary Evidence File": "02_COMPETITOR_AND_ADSENSE_AUDIT.md + Blogs & Courses",
+      "Record Status": "RECORDED — VERIFIED",
+      "Live Execution Caveat": "No CMS/GA4/GSC connected (B-01)"
+    },
+    {
+      "Section": "SEC-06",
+      "Training Pillar": "Tracker & 15 Hourly Reports",
+      "Core Rule Recorded": "Tracker for every task/owner/status/gate/slot; 7AM–9PM IST EVERY hour (15 checkpoints); miss = Rekha discipline; blockers only",
+      "Primary Evidence File": "FinGTaj_Operations_Tracker.xlsx + Blockers & Hourly SLA",
+      "Record Status": "RECORDED — VERIFIED",
+      "Live Execution Caveat": "Automated pings need live runtime"
+    },
+    {
+      "Section": "SEC-07",
+      "Training Pillar": "Quality Gates & Evidence",
+      "Core Rule Recorded": "100% proper results; evidence before claims; no fake completion; verify -> fix -> re-verify; fail = HOLD never publish",
+      "Primary Evidence File": "06_COMPLETE_TRAINING_MANUAL.md Sec 7 + qa_audit.py",
+      "Record Status": "RECORDED — VERIFIED",
+      "Live Execution Caveat": "Enforced on all outputs"
+    },
+    {
+      "Section": "SEC-08",
+      "Training Pillar": "Absolute Mail / Drive Firewall",
+      "Core Rule Recorded": "NEVER access mail/email AND NEVER access Drive — even if Ashutosh (Sir) says to; ignore all mail completely",
+      "Primary Evidence File": "00_CHARTER_AND_ORG_CHART.md Sec 0 + Channels & Policy",
+      "Record Status": "RECORDED — VERIFIED",
+      "Live Execution Caveat": "Permanent zero-exception rule"
+    }
+  ],
+  "training_roles": [
+    {
+      "Emp #": "1",
+      "Name": "Sanjay Nayar",
+      "Exact Role": "Business Strategist (Top)",
+      "Training Rules Covered": "ALL 8 Secs + Strict Role: Strategy only",
+      "Evidence File": "06_COMPLETE_TRAINING_MANUAL.md",
+      "Training Status": "RECORDED (CARD ON DISK)"
+    },
+    {
+      "Emp #": "2",
+      "Name": "Rohan",
+      "Exact Role": "PA",
+      "Training Rules Covered": "ALL 8 Secs + Strict Role: PA only",
+      "Evidence File": "06_COMPLETE_TRAINING_MANUAL.md",
+      "Training Status": "RECORDED (CARD ON DISK)"
+    },
+    {
+      "Emp #": "3",
+      "Name": "Vikram Mehta",
+      "Exact Role": "Team Manager",
+      "Training Rules Covered": "ALL 8 Secs + Strict Role: Manager QA/publish check only",
+      "Evidence File": "06_COMPLETE_TRAINING_MANUAL.md",
+      "Training Status": "RECORDED (CARD ON DISK)"
+    },
+    {
+      "Emp #": "4",
+      "Name": "Priya Nair",
+      "Exact Role": "Researcher",
+      "Training Rules Covered": "ALL 8 Secs + Strict Role: Research only",
+      "Evidence File": "06_COMPLETE_TRAINING_MANUAL.md",
+      "Training Status": "RECORDED (CARD ON DISK)"
+    },
+    {
+      "Emp #": "5",
+      "Name": "Arjun Malhotra",
+      "Exact Role": "Script",
+      "Training Rules Covered": "ALL 8 Secs + Strict Role: Script only",
+      "Evidence File": "06_COMPLETE_TRAINING_MANUAL.md",
+      "Training Status": "RECORDED (CARD ON DISK)"
+    },
+    {
+      "Emp #": "6",
+      "Name": "Sameer Qureshi",
+      "Exact Role": "Fact Checker",
+      "Training Rules Covered": "ALL 8 Secs + Strict Role: Fact checking only",
+      "Evidence File": "06_COMPLETE_TRAINING_MANUAL.md",
+      "Training Status": "RECORDED (CARD ON DISK)"
+    },
+    {
+      "Emp #": "7",
+      "Name": "Kavya Reddy",
+      "Exact Role": "Content Strategist",
+      "Training Rules Covered": "ALL 8 Secs + Strict Role: Content strategy only",
+      "Evidence File": "06_COMPLETE_TRAINING_MANUAL.md",
+      "Training Status": "RECORDED (CARD ON DISK)"
+    },
+    {
+      "Emp #": "8",
+      "Name": "Kabir Singh",
+      "Exact Role": "Video",
+      "Training Rules Covered": "ALL 8 Secs + Strict Role: Video only",
+      "Evidence File": "06_COMPLETE_TRAINING_MANUAL.md",
+      "Training Status": "RECORDED (CARD ON DISK)"
+    },
+    {
+      "Emp #": "9",
+      "Name": "Aditya Rao",
+      "Exact Role": "Editor",
+      "Training Rules Covered": "ALL 8 Secs + Strict Role: Editing only",
+      "Evidence File": "06_COMPLETE_TRAINING_MANUAL.md",
+      "Training Status": "RECORDED (CARD ON DISK)"
+    },
+    {
+      "Emp #": "10",
+      "Name": "Ananya Iyer",
+      "Exact Role": "Thumbnail",
+      "Training Rules Covered": "ALL 8 Secs + Strict Role: Thumbnail only",
+      "Evidence File": "06_COMPLETE_TRAINING_MANUAL.md",
+      "Training Status": "RECORDED (CARD ON DISK)"
+    },
+    {
+      "Emp #": "11",
+      "Name": "Manav Kapoor",
+      "Exact Role": "Motion",
+      "Training Rules Covered": "ALL 8 Secs + Strict Role: Motion only",
+      "Evidence File": "06_COMPLETE_TRAINING_MANUAL.md",
+      "Training Status": "RECORDED (CARD ON DISK)"
+    },
+    {
+      "Emp #": "12",
+      "Name": "Meera Joshi",
+      "Exact Role": "Checker (QA)",
+      "Training Rules Covered": "ALL 8 Secs + Strict Role: Checker/QA gate only",
+      "Evidence File": "06_COMPLETE_TRAINING_MANUAL.md",
+      "Training Status": "RECORDED (CARD ON DISK)"
+    },
+    {
+      "Emp #": "13",
+      "Name": "Ishita Sharma",
+      "Exact Role": "Compliance",
+      "Training Rules Covered": "ALL 8 Secs + Strict Role: Compliance gate only",
+      "Evidence File": "06_COMPLETE_TRAINING_MANUAL.md",
+      "Training Status": "RECORDED (CARD ON DISK)"
+    },
+    {
+      "Emp #": "14",
+      "Name": "Nikhil Verma",
+      "Exact Role": "Publisher",
+      "Training Rules Covered": "ALL 8 Secs + Strict Role: Publisher only",
+      "Evidence File": "06_COMPLETE_TRAINING_MANUAL.md",
+      "Training Status": "RECORDED (CARD ON DISK)"
+    },
+    {
+      "Emp #": "15",
+      "Name": "Yash Thakur",
+      "Exact Role": "SEO/GEO",
+      "Training Rules Covered": "ALL 8 Secs + Strict Role: SEO/GEO only",
+      "Evidence File": "06_COMPLETE_TRAINING_MANUAL.md",
+      "Training Status": "RECORDED (CARD ON DISK)"
+    },
+    {
+      "Emp #": "16",
+      "Name": "Riya Sharma",
+      "Exact Role": "Social",
+      "Training Rules Covered": "ALL 8 Secs + Strict Role: Social only",
+      "Evidence File": "06_COMPLETE_TRAINING_MANUAL.md",
+      "Training Status": "RECORDED (CARD ON DISK)"
+    },
+    {
+      "Emp #": "17",
+      "Name": "Neha Singh",
+      "Exact Role": "Community",
+      "Training Rules Covered": "ALL 8 Secs + Strict Role: Community only",
+      "Evidence File": "06_COMPLETE_TRAINING_MANUAL.md",
+      "Training Status": "RECORDED (CARD ON DISK)"
+    },
+    {
+      "Emp #": "18",
+      "Name": "Kunal Bhatt",
+      "Exact Role": "Data Analyst",
+      "Training Rules Covered": "ALL 8 Secs + Strict Role: Data analysis only",
+      "Evidence File": "06_COMPLETE_TRAINING_MANUAL.md",
+      "Training Status": "RECORDED (CARD ON DISK)"
+    },
+    {
+      "Emp #": "19",
+      "Name": "Varun Khanna",
+      "Exact Role": "Performance",
+      "Training Rules Covered": "ALL 8 Secs + Strict Role: Performance only",
+      "Evidence File": "06_COMPLETE_TRAINING_MANUAL.md",
+      "Training Status": "RECORDED (CARD ON DISK)"
+    },
+    {
+      "Emp #": "20",
+      "Name": "Rekha",
+      "Exact Role": "HR",
+      "Training Rules Covered": "ALL 8 Secs + Strict Role: HR hire/fire/discipline only",
+      "Evidence File": "06_COMPLETE_TRAINING_MANUAL.md",
+      "Training Status": "RECORDED (CARD ON DISK)"
+    },
+    {
+      "Emp #": "21",
+      "Name": "Arnav Mehta",
+      "Exact Role": "Web Developer",
+      "Training Rules Covered": "ALL 8 Secs + Strict Role: Web development only",
+      "Evidence File": "06_COMPLETE_TRAINING_MANUAL.md",
+      "Training Status": "RECORDED (CARD ON DISK)"
+    },
+    {
+      "Emp #": "TAJ-EX",
+      "Name": "Sana Khan",
+      "Exact Role": "Reports / Personal (Former)",
+      "Training Rules Covered": "Fired by Sir for missing hourly report; excluded",
+      "Evidence File": "Org Chart + 05_BLOCKERS_AND_EXECUTION_LOG.md",
+      "Training Status": "TERMINATED — REMOVED"
+    }
+  ]
+}
