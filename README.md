@@ -10,13 +10,19 @@ Separate online tracker website for **Ashutosh Kumar (Sir)** — **does NOT touc
 - **Dual Site Audit Tab:** Real HTTP/HTML evidence for `www.fingtaj.com` (read-only) and tracker
 - **Firewall:** NEVER access Email/Mail & NEVER access Drive (even if Sir says to).
 
-## Cloudflare Workers Static Assets Deployment (`fingtaj-tracker`)
-- `wrangler.jsonc` uses **Workers Static Assets** format (`name: "fingtaj-tracker"`, `compatibility_date: "2026-12-01"`, `assets.directory: "./public"` — no `main` script needed, no `pages_build_output_dir`).
-- `./public/` contains **ONLY** the 5 served web files (`index.html`, `data.json`, `audit_findings.json`, `robots.txt`, `_headers`). Python scripts & docs are never exposed.
-- Deploy command in Cloudflare Workers Builds: **`npx wrangler deploy`**
-- After build succeeds → Worker **Settings → Domains & Routes → Add → Custom Domain → `autopilot.fingtaj.com`** *(does NOT modify `fingtaj.com` root DNS)*.
+## Free Worker-Level Auth Setup (No Card / No Zero Trust Required)
+`src/index.js` runs in front of **all** static assets (`assets.run_worker_first: true`), protecting `/`, `/index.html`, `/data.json`, and `/audit_findings.json`.
+
+1. Open **Cloudflare Dashboard → Workers & Pages → `fingtaj-tracker` → Settings → Variables and Secrets**.
+2. Click **Add → Type: Secret**:
+   - Name: **`TRACKER_PASSWORD`** · Value: your strong private passphrase (`>= 8` chars; **never** paste in code/chat/repo).
+   - *(Optional, recommended)* Name: **`SESSION_SECRET`** · Value: a random 32+ char secret for independent HMAC cookie signing.
+3. Click **Deploy / Save** — Worker switches immediately from `503 Fail-Closed` to live `Login Required`.
+4. Open **`https://autopilot.fingtaj.com`** → sign in on the TAJ login page → sets `__Host-ft_session` (`HttpOnly; Secure; SameSite=Strict`, 24h TTL). Click **Logout** anytime to revoke cookie.
+
+**Important Security Warning:** The GitHub Pages mirror (`theaashutoshjha.github.io/fingtaj-tracker/`) and a public GitHub repo **bypass** Worker auth. Disable GitHub Pages once `autopilot.fingtaj.com` auth is active (and set the repo **Private** if your Cloudflare GitHub App has access to private repos).
 
 ## Syncing Fresh Data
 1. Update `/home/antigravity/fingtaj/tracker/*.csv`
 2. Run `python3 sync_from_tracker.py` (updates `data.json` AND mirrors the 5 served files into `./public/`)
-3. Commit & push to `main` — Cloudflare Workers & GitHub Pages both redeploy automatically.
+3. Commit & push to `main` — Cloudflare Workers redeploys automatically (`npx wrangler deploy`).
